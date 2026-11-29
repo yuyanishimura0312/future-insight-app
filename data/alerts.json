@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:07:14.712035+00:00",
-  "total_articles_analyzed": 704658,
+  "generated_at": "2026-11-29T20:13:58.413580+00:00",
+  "total_articles_analyzed": 707485,
   "alert_counts": {
     "emergence": 12,
     "surge": 12,
@@ -12,8 +12,8 @@
       "type": "SURGE",
       "level": "high",
       "topic": "institute",
-      "mentions": 1409,
-      "ratio": 1273.9,
+      "mentions": 1411,
+      "ratio": 1273.4,
       "historical_avg": 0.4,
       "categories": [
         "Political",
@@ -23,10 +23,10 @@
         "Technological",
         "Legal"
       ],
-      "alert_title": "研究機関の急増",
-      "description": "『institute』というキーワードが過去平均の1273倍に増加し、政治から技術まで全PESTLE分野で言及されています。グローバル・サウスの産業政策、カーボンニュートラル研究、国際標準化など、政策立案と研究が密接に連動する傾向が顕著です。今後、発展途上国を含む各国の研究機関が気候変動・循環経済などの重要課題解決の中核プレイヤーとして台頭することが予想されます。",
-      "alert_title_en": "Surge in Institute-Related Discourse",
-      "description_en": "The keyword 'institute' surged over 1,200 times average across all PESTLE fields, reflecting institutional approaches to global challenges. Research institutions are becoming central to policy implementation on climate, industrial strategy, and international standards, signaling a shift toward evidence-based governance."
+      "alert_title": "研究機関の役割拡大",
+      "description": "政策・技術・環境課題に関わる研究機関への言及が過去平均の1273倍に急増。グローバルサウスの産業政策から炭素中立研究まで、多分野で研究機関が問題解決の中核を担う動きが顕著。今後、政策決定における研究機関の影響力と予算配分がさらに増加する可能性が高い。",
+      "alert_title_en": "Research Institutes Becoming Policy Central",
+      "description_en": "References to research institutes across PESTLE domains surged 1273x, reflecting their expanding role in addressing climate, industrial and technology challenges globally. This signals increasing institutional dependence on research-backed policy formulation in the coming years."
     },
     {
       "type": "SURGE",
@@ -43,10 +43,10 @@
         "Technological",
         "Legal"
       ],
-      "alert_title": "研究機関の全域的重要性",
-      "description": "『research institute』が過去平均の7119倍に増加し、特に環境・経済・技術分野で頻出しています。野生動物追跡から法務研究まで、多角的な課題解決に研究機関が動員されています。この傾向は、複雑な社会課題への対応が単一セクターではなく、学際的かつ国際的な研究基盤の構築を必要としていることを示唆しています。",
-      "alert_title_en": "Research Institute Prominence Across Sectors",
-      "description_en": "Research institutes experienced extreme keyword surge (7,119x), indicating their elevated role in addressing environmental, economic, and technological challenges globally. This signals growing reliance on institutional knowledge networks for complex problem-solving."
+      "alert_title": "野外調査と国際標準化",
+      "description": "research instituteの1175回出現は、気候・生態系追跡（オオカバマダラ渡動調査）と国際標準化会議への人材派遣という二つの異なる活動をカバー。研究機関が基礎科学と国際標準設定の両輪を担う傾向が顕著。多領域連携による実装型研究への投資拡大が予想される。",
+      "alert_title_en": "Research Institutes Bridging Field Science and Standards",
+      "description_en": "The 7120x surge in 'research institute' mentions spans ecosystem monitoring and international standardization initiatives, indicating institutions are increasingly bridging fundamental science with global standard-setting activities, reshaping innovation governance."
     },
     {
       "type": "SURGE",
@@ -63,10 +63,10 @@
         "Technological",
         "Legal"
       ],
-      "alert_title": "野村研究所の可視性急増",
-      "description": "※ノイズの可能性が高い。野村総研の採用公告や人事異動に関する記事が重複出現しており、検索インデックスの技術的異常が原因と考えられます。ただし、同機関が情報通信・標準化分野で人材募集を積極化している点は、デジタル変革への企業対応を反映しています。",
-      "alert_title_en": "Nomura Research Institute Visibility Spike",
-      "description_en": "※High noise probability. Repeated announcements about Nomura Research Institute's recruitment drive indicate indexing artifacts, though it reflects active talent mobilization in ICT standardization—a genuine trend in digital transformation."
+      "alert_title": "野村総研の可視化",
+      "description": "※ノイズの可能性が高い。野村総研(NRI)の組織改正・人事異動や過去公募の重複記事がメインで、実質的な新兆候ではなく、同一ニュース源の技術的な重複検出と考えられる。トレンド信号として活用する価値は限定的。",
+      "alert_title_en": "Nomura Research Institute Organizational Changes",
+      "description_en": "※High noise probability. Multiple duplicate articles about NRI organizational restructuring appear to reflect technical duplication rather than a significant policy or market shift, limiting meaningful foresight value."
     },
     {
       "type": "SURGE",
@@ -82,10 +82,10 @@
         "Technological",
         "Legal"
       ],
-      "alert_title": "※Nomuraキーワード異常",
-      "description": "※ノイズの可能性が高い。野村研究所の公開情報が大量に重複索引されている検索エンジン現象と見られます。実質的な兆候価値は低く、データ品質の確認が必要です。",
-      "alert_title_en": "Nomura Keyword Anomaly",
-      "description_en": "※High noise probability. Duplicate indexing of Nomura Research Institute announcements suggests search engine artifacts rather than meaningful trend signal."
+      "alert_title": "野村総研組織再編",
+      "description": "※ノイズの可能性が高い。アラート3と同じく野村総研の組織改正に関する重複記事が大量検出されたもので、実質的には単一イベントの複製。メディアの技術的配信重複が原因と推定され、新兆候としての信頼性は低い。",
+      "alert_title_en": "NRI Organizational Restructuring Signal",
+      "description_en": "※High noise probability. Duplicate NRI organizational announcements; likely reflects media syndication duplication rather than a genuine policy signal requiring strategic attention."
     },
     {
       "type": "SURGE",
@@ -101,10 +101,10 @@
         "Technological",
         "Legal"
       ],
-      "alert_title": "※Nomura組織ノイズ",
-      "description": "※ノイズの可能性が高い。野村総研の組織改正通知が反復掲載されており、実質的な新兆候ではなく技術的重複です。",
-      "alert_title_en": "Nomura Organization Noise",
-      "description_en": "※High noise probability. Repeated organizational restructuring notices indicate indexing duplication rather than substantive signals."
+      "alert_title": "野村研究院の重複検出",
+      "description": "※ノイズの可能性が高い。アラート3・4と同一の野村総研関連ニュース重複で、実質的な新情報が無い。自動検出アルゴリズムが多言語・複数媒体からの同一ニュース再掲を異なるトピックとして識別した技術的な誤検知と考えられる。",
+      "alert_title_en": "Institute NRI Detection Artifact",
+      "description_en": "※High noise probability. Identical NRI-related news duplication across multiple alert categories; represents technical detection artifact rather than meaningful signal."
     },
     {
       "type": "CROSSOVER",
@@ -120,16 +120,16 @@
         "Technological"
       ],
       "n_categories": 6,
-      "alert_title": "研究機関の横断的結集",
-      "description": "『research institute』が6つのPESTLE分野に同時出現し、政策・環境・経済・法務・社会・技術の課題解決に統合的に機能しています。モナルコ蝶の移動追跡から気候投資、法律テックまで、研究機関が複合的課題の調整役となっています。今後、ESG投資や気候ファイナンスの実装フェーズでは、研究機関がバリデーション・基準設定の要となるでしょう。",
-      "alert_title_en": "Research Institute Cross-Sector Integration",
-      "description_en": "Research institutes appear across all six PESTLE dimensions simultaneously, functioning as integrators of climate, economic, legal, and social solutions. This indicates their centrality in implementing complex multi-stakeholder initiatives."
+      "alert_title": "研究機関の全領域展開",
+      "description": "研究機関が政治・経済・社会・環境・技術・法律の全6領域で同時に言及される状況が横断的に検出。生態系調査から資本市場規制、循環経済まで、研究機関の「問題解決プラットフォーム」化が進行。産学連携と政策研究の融合加速が示唆される。",
+      "alert_title_en": "Research Institutions Operating Cross-PESTLE",
+      "description_en": "Research institutions simultaneously span all six PESTLE domains, from ecological tracking to capital market regulation, signaling their transformation into integrated problem-solving platforms requiring multi-stakeholder collaboration frameworks."
     },
     {
       "type": "CROSSOVER",
       "level": "high",
       "topic": "brazil",
-      "mentions": 848,
+      "mentions": 854,
       "categories": [
         "Economic",
         "Environmental",
@@ -139,16 +139,16 @@
         "Technological"
       ],
       "n_categories": 6,
-      "alert_title": "ブラジル政治の複合危機",
-      "description": "ブラジルが経済・環境・法律・政治・社会・技術の全領域で同時出現し、大統領選挙、オンラインギャンブル規制、気候投資ファイナンスという異なる課題が同時進行しています。ルラ政権の再選と反腐敗闘争、オンラインギャンブル債務問題の組み合わせは、政治的正当性と経済的安定性が並行して問われていることを示唆しており、ラテンアメリカ全域の政治経済に波及するリスクがあります。",
-      "alert_title_en": "Brazil's Multi-Crisis Political Economy",
-      "description_en": "Brazil appears across all PESTLE dimensions simultaneously, with presidential elections, online gambling regulation, and climate finance converging. This signals institutional stress where political legitimacy and economic stability are simultaneously tested."
+      "alert_title": "ブラジル選挙危機",
+      "description": "ブラジル大統領選が6領域で横断的に言及され、ルーラ対ボルソナーロの対立が経済格差・オンライン投機・気候政策まで広範に波及。選挙結果がグローバル供給網と脱炭素戦略に直結する構図が浮上。2026年のラテンアメリカ地政学リスク要因として注視が必要。",
+      "alert_title_en": "Brazil Election's Multi-Sector Impact",
+      "description_en": "Brazil's presidential race spans economic, environmental, legal, political, and social domains, with implications for global supply chains and climate policy, signaling emerging market electoral volatility as systemic risk factor."
     },
     {
       "type": "CROSSOVER",
       "level": "high",
       "topic": "european parliament",
-      "mentions": 828,
+      "mentions": 842,
       "categories": [
         "Economic",
         "Environmental",
@@ -158,36 +158,16 @@
         "Technological"
       ],
       "n_categories": 6,
-      "alert_title": "欧州議会の循環経済推進",
-      "description": "欧州議会が全PESTLE領域で言及され、循環経済・環境規制・廃棄物資源化という統合的アジェンダが展開中です。化学物質規制（Annex XVII/III修正）や水産業との連携から、EUが規制・産業政策・国際協力を組み合わせて循環経済への制度的転換を進めていることが明確です。これは今後の企業コンプライアンスと製品設計に直結する重要な政策シフトです。",
-      "alert_title_en": "European Parliament's Circular Economy Framework",
-      "description_en": "European Parliament simultaneously addresses economic, environmental, legal, political, social, and technological aspects of circular economy transition. Regulatory amendments to chemical restrictions signal binding institutional shift affecting global supply chains."
-    },
-    {
-      "type": "SURGE",
-      "level": "high",
-      "topic": "midterms",
-      "mentions": 371,
-      "ratio": 1430.6,
-      "historical_avg": 0.1,
-      "categories": [
-        "Political",
-        "Environmental",
-        "Economic",
-        "Social",
-        "Technological",
-        "Legal"
-      ],
-      "alert_title": "米国中間選挙の多層性",
-      "description": "『midterms』が過去平均の1430倍に増加し、共和党による不法移民投票詐欺対策、郵便投票制限、政府予算の政治化など、民主主義の基本的プロセスが分極化の焦点となっています。米国の政治的分裂が投票システム自体の信頼性問題に発展し、今後の選挙制度と国内統治の安定性に影響する重要な兆候です。",
-      "alert_title_en": "U.S. Midterms as Contested Democratic Process",
-      "description_en": "Midterms keyword surge reflects polarization around voting mechanisms and electoral procedures themselves. The convergence of immigration control, mail-in voting restrictions, and government shutdown signals deep institutional stress in U.S. democratic processes."
+      "alert_title": "EU循環経済と規制",
+      "description": "欧州議会が全6PESTLE領域で言及され、循環経済・廃棄物資源化・国際協力が統合的に推進される様相。議会決議による規制強化が企業の製品設計から資金調達まで波及効果を生み出す。2026年以降の欧州企業の競争力再編が加速する見通し。",
+      "alert_title_en": "EU Parliament Drives Circular Economy Integration",
+      "description_en": "European Parliament simultaneously addresses circular economy, waste valorization, and international cooperation across all PESTLE domains, signaling accelerated regulatory convergence reshaping corporate operations and financing strategies post-2026."
     },
     {
       "type": "CROSSOVER",
       "level": "high",
       "topic": "openai",
-      "mentions": 367,
+      "mentions": 375,
       "categories": [
         "Economic",
         "Environmental",
@@ -198,15 +178,35 @@
       ],
       "n_categories": 6,
       "alert_title": "OpenAI規制と競争激化",
-      "description": "OpenAIが全PESTLE領域で同時言及され、AI企業のセキュリティ脆弱性（Claude利用の不正アクセス）、ChatGPT SpaceによるGoogle競争、連邦取引委員会による調査という複合的なプレッシャーに直面しています。AI産業の規制枠組みと市場競争が同時に加速する中、今後のAI企業の事業継続性と信頼性がより厳格に問われることになります。",
-      "alert_title_en": "OpenAI Under Multi-Front Pressure",
-      "description_en": "OpenAI simultaneously faces cybersecurity vulnerabilities, enterprise product competition with Google, and FTC investigations across economic, legal, and social dimensions. This signals emerging regulatory closure and competitive intensification in AI sector."
+      "description": "OpenAIが全6領域で言及され、セキュリティ脆弱性・製品展開・規制当局調査が並行。ChatGPT Spaceなど新サービス展開と競争激化、同時に米国・日本の規制当局による監視強化が進行。AI企業の事業・法務・技術リスクの複合化が顕著。",
+      "alert_title_en": "OpenAI Faces Regulatory and Competitive Pressures",
+      "description_en": "OpenAI's cross-PESTLE presence reflects simultaneous product expansion (ChatGPT Space), security vulnerabilities, and regulatory investigations, indicating AI governance frameworks are fragmenting across jurisdictions and creating operational complexity."
+    },
+    {
+      "type": "SURGE",
+      "level": "high",
+      "topic": "midterms",
+      "mentions": 372,
+      "ratio": 1434.5,
+      "historical_avg": 0.1,
+      "categories": [
+        "Political",
+        "Environmental",
+        "Economic",
+        "Social",
+        "Technological",
+        "Legal"
+      ],
+      "alert_title": "米国中間選挙前置き戦",
+      "description": "midtermsが過去平均の1434倍に言及され、投票制限・移民問題・予算案の攻防が激化。トランプ前大統領による制度的攻撃と民主党の防御が二極化し、選挙制度の正統性そのものが問われ始めた。米国民主主義制度の脆弱性が実装レベルで露呈している。",
+      "alert_title_en": "US Midterms Expose Democratic System Vulnerabilities",
+      "description_en": "Midterms references surged 1434x amid voting restrictions and immigration disputes, revealing deep institutional disputes over electoral legitimacy and signaling ongoing erosion of democratic norms in US political competition."
     },
     {
       "type": "CROSSOVER",
       "level": "high",
       "topic": "france",
-      "mentions": 310,
+      "mentions": 313,
       "categories": [
         "Economic",
         "Environmental",
@@ -216,33 +216,33 @@
         "Technological"
       ],
       "n_categories": 6,
-      "alert_title": "フランスの債務危機と移民政策",
-      "description": "フランスが全PESTLE領域で言及され、10年債利回りの急上昇（1987年以来最大の四半期上昇）、2027年予算の緊縮化、英仏間の移民協定破棄という複合的な危機が顕在化しています。財政難と移民・パンデミック対応が同時進行し、欧州経済の安定性と政治的結束が試される重要な局面です。",
-      "alert_title_en": "France's Fiscal and Migration Policy Crisis",
-      "description_en": "France faces simultaneous sovereign debt stress (largest quarterly yield surge since 1987), budget austerity, and migration policy breakdown with UK. This signals broader European fiscal fragility and political alignment challenges."
+      "alert_title": "フランス財政危機と債券市場",
+      "description": "フランスが全6領域で言及される中、10年国債利回りが1987年以来の最大四半期上昇を記録。移民政策の撤回、国防支出の増加、ユーロ圏の信用分断懸念が連鎖。欧州通貨統合の安定性が問われ始め、金融市場の再編リスクが高まっている。",
+      "alert_title_en": "France Debt Crisis Threatens Eurozone Stability",
+      "description_en": "France's bond yields surge amid migration policy reversals and defense spending hikes, signaling renewed eurozone fiscal fragmentation risks and potential capital market repricing of sovereign credit across EU periphery."
     },
     {
       "type": "SURGE",
       "level": "high",
       "topic": "malvinas",
-      "mentions": 287,
-      "ratio": 5843.3,
+      "mentions": 293,
+      "ratio": 5965.5,
       "historical_avg": 0.0,
       "categories": [
         "Political",
         "Legal"
       ],
-      "alert_title": "マルビナス問題の再発火",
-      "description": "『malvinas』がフォークランド問題として過去平均の5843倍に増加し、トランプ大統領の発言がアルゼンチン政治を揺動させています。領土紛争が米国大統領発言によって再燃する構図は、ラテンアメリカの地政学的不安定性を高め、一国の外交的言及が地域秩序に直結することを示唆しており、多国間関係の予測可能性が低下しています。",
-      "alert_title_en": "Malvinas/Falklands Issue Resurges",
-      "description_en": "Malvinas keyword surge reflects Trump administration comment destabilizing Argentine domestic politics. This signals geopolitical volatility where U.S. executive statements can trigger regional tensions despite historical agreement frameworks."
+      "alert_title": "マルビナス問題の再燃",
+      "description": "マルビナス（フォークランド）領有権がトランプ発言で過去平均の5965倍に言及され、アルゼンチン全土で政治混乱が発生。米国大統領級の発言が地域紛争を再刺激する構図が顕在化。南米地政学と米国外交政策の予測不可能性が増す。",
+      "alert_title_en": "Falkland Islands Dispute Resurfaces via US Leadership",
+      "description_en": "Trump's Malvinas remarks triggered 5965x surge in references and sparked nationwide Argentine political turbulence, exemplifying how US presidential rhetoric can unexpectedly destabilize regional territorial disputes."
     },
     {
       "type": "SURGE",
       "level": "high",
       "topic": "brics summit",
-      "mentions": 257,
-      "ratio": 2973.0,
+      "mentions": 258,
+      "ratio": 2984.6,
       "historical_avg": 0.0,
       "categories": [
         "Political",
@@ -251,10 +251,26 @@
         "Social",
         "Technological"
       ],
-      "alert_title": "BRICS首脳会議の重要性上昇",
-      "description": "『brics summit』が過去平均の2973倍に増加し、インド開催の2026年首脳会議がロシア・中国・西側の均衡問題として注視されています。米国・イラン紛争、多極化への対抗、経済ブロック化という文脈で、BRICSが代替的国際秩序の構築プレイヤーとして機能する兆候です。今後、BRICS加盟国拡大と通貨・金融制度の独立性が地政学的競争の中核となるでしょう。",
-      "alert_title_en": "BRICS Summit Elevated Geopolitical Significance",
-      "description_en": "BRICS Summit surge reflects its positioning as counterweight to Western-led order amid U.S.-Iran conflict and multipolar tension. India's 2026 host role signals institutional consolidation of alternative international arrangements."
+      "alert_title": "BRICS非西欧戦線強化",
+      "description": "BRICS首脳会議が過去平均の2984倍言及され、ロシア・中国・インドの非西欧同盟形成が加速。米国・イラン対立下での開催で、エネルギー・金融・技術の「非ドル化」戦略が具体化。グローバル秩序の多極化と資本流動の地政学化が進行中。",
+      "alert_title_en": "BRICS Accelerates De-Dollarization Strategy",
+      "description_en": "BRICS Summit references surged 2984x, signaling coordinated non-Western bloc strategy for energy, finance and technology de-coupling from US-led systems amid escalating US-Iran tensions."
+    },
+    {
+      "type": "SURGE",
+      "level": "high",
+      "topic": "cop climate",
+      "mentions": 225,
+      "ratio": 3272.1,
+      "historical_avg": 0.0,
+      "categories": [
+        "Political",
+        "Environmental"
+      ],
+      "alert_title": "COP気候交渉の崩落",
+      "description": "COP気候会談が過去平均の3272倍言及され、最終段階での合意崩落が報道。交渉決裂による先進国・途上国の対立深化が顕著。2026年以降の国別減排目標の実行性が危機に直面し、民間セクターの自主行動への依存が一層高まる見通し。",
+      "alert_title_en": "COP Climate Talks Collapse at Final Stage",
+      "description_en": "COP references surged 3272x as negotiations failed at the final stage, deepening developed-developing nation rifts and shifting decarbonization responsibility toward voluntary private-sector action with uncertain outcomes."
     },
     {
       "type": "SURGE",
@@ -269,49 +285,17 @@
         "Social",
         "Legal"
       ],
-      "alert_title": "ボルソナロ一族の政治的危機",
-      "description": "『vio bolsonaro』がフラビオ・ボルソナロの汚職疑惑と投票動向の劇的な変化を反映し、過去平均の6617倍に増加しています。ルラに対する2回戦での逆転という世論調査結果が腐敗疑惑と並行して報告されており、ブラジルの政治的分極化が法治国家的基盤を脅かしている重要な兆候です。",
-      "alert_title_en": "Bolsonaro Family Political-Legal Crisis",
-      "description_en": "Flávio Bolsonaro's corruption allegations coincide with polls showing electoral turnaround against Lula, signaling Brazil's institutional fragility where legal and political legitimacy are simultaneously contested."
-    },
-    {
-      "type": "SURGE",
-      "level": "high",
-      "topic": "cop climate",
-      "mentions": 221,
-      "ratio": 3214.0,
-      "historical_avg": 0.0,
-      "categories": [
-        "Political",
-        "Environmental"
-      ],
-      "alert_title": "COP気候交渉の政治的瓦解",
-      "description": "『cop climate』が過去平均の3214倍に増加し、COP気候交渉が「最後の瞬間に崩壊」という報告が焦点化しています。グローバルな気候合意の政治的脆弱性が明白になり、各国の国益と気候目標の不整合が深刻化していることを示唆しています。今後、気候政策は各国・各セクターの裁量的実装に依存する傾向が強まるでしょう。",
-      "alert_title_en": "COP Climate Negotiations Political Collapse",
-      "description_en": "COP climate surge reflects critical negotiations collapsing at the final moment, signaling fragility of global climate consensus. National interest conflicts and inadequate binding mechanisms are becoming more visible."
-    },
-    {
-      "type": "SURGE",
-      "level": "high",
-      "topic": "monarch",
-      "mentions": 171,
-      "ratio": 1192.3,
-      "historical_avg": 0.0,
-      "categories": [
-        "Political",
-        "Social"
-      ],
-      "alert_title": "オオカバマダラ蝶の移動追跡",
-      "description": "『monarch』がオオカバマダラの移動に関するコンテンツで過去平均の1192倍に増加し、市民参加型の自然観察が話題化しています。個別の生物多様性保全から全社的な環境教育・市民科学への展開が進行中で、気候変動による生態系影響の可視化が社会的関心を高めています。",
-      "alert_title_en": "Monarch Butterfly Migration Tracking Surge",
-      "description_en": "Monarch migration content surge reflects public engagement in citizen science and biodiversity monitoring. This signals growing awareness of climate impacts on migration patterns and ecosystem vulnerability."
+      "alert_title": "ボルソナーロ家の政治転換",
+      "description": "フラビオ・ボルソナーロ関連言及が過去平均の6617倍に激増し、汚職疑惑と選挙出馬が並行する緊張関係が顕在化。ブラジル民主主義の司法機能と政治的分極が深刻化。法と政治の境界が曖昧化する南米新興国の制度脆弱性が露呈。",
+      "alert_title_en": "Flavio Bolsonaro Corruption Probe Amid Electoral Ambitions",
+      "description_en": "References to Flavio Bolsonaro surged 6617x amid simultaneous corruption investigation and political ambitions, exemplifying deepening judicial-political tensions and institutional fragility in Brazilian democracy."
     },
     {
       "type": "SURGE",
       "level": "high",
       "topic": "climate summit",
-      "mentions": 170,
-      "ratio": 1201.8,
+      "mentions": 171,
+      "ratio": 1208.9,
       "historical_avg": 0.0,
       "categories": [
         "Political",
@@ -319,10 +303,26 @@
         "Social",
         "Technological"
       ],
-      "alert_title": "気候サミット多元化",
-      "description": "『climate summit』が過去平均の1201倍に増加し、COP31に向けたトルコのAI活用、UN気候サミットでの化石燃料廃止議論など、気候サミットが多様な課題統合の場に進化しています。気候変動対策がAI・技術・エネルギー政策と不可分に結合し、単なる環境会議から経済・技術転換の政治的場へと転換する兆候です。",
-      "alert_title_en": "Climate Summit Multi-Issue Integration",
-      "description_en": "Climate summit surge reflects evolving function from environmental conferences to platforms integrating technology, energy, and economic transformation. Turkey's AI initiative ahead of COP31 signals technological dimensions now central to climate governance."
+      "alert_title": "気候サミット戦略再編",
+      "description": "climate summitが過去平均の1208倍言及され、トルコによるAI活用の気候対策への組み込みが発表。従来の政治交渉型から技術実装型へのシフトが明確化。デジタルツール導入による気候ガバナンス効率化と、テック企業の政策内部化が加速する見通し。",
+      "alert_title_en": "Climate Summits Pivot to AI-Enabled Solutions",
+      "description_en": "Climate summit references surged 1208x as Turkey launched AI initiatives for COP31, signaling shift from political negotiation to tech-enabled implementation, with implications for corporate climate policy integration strategies."
+    },
+    {
+      "type": "SURGE",
+      "level": "high",
+      "topic": "monarch",
+      "mentions": 171,
+      "ratio": 1176.2,
+      "historical_avg": 0.0,
+      "categories": [
+        "Political",
+        "Social"
+      ],
+      "alert_title": "オオカバマダラ渡動追跡",
+      "description": "monarchが過去平均の1176倍言及され、自然保護と市民参加型調査が拡大。生態系モニタリングが地域イベント化する傾向が顕著。生物多様性喪失への一般市民の関与深化と、自然データの公開性が高まる可能性がある。",
+      "alert_title_en": "Monarch Butterfly Migration Tracking Scales Citizen Science",
+      "description_en": "Monarch migration references surged 1176x, reflecting expansion of citizen-led ecosystem monitoring initiatives across North America, signaling public engagement with biodiversity loss as emerging social priority."
     },
     {
       "type": "EMERGENCE",
@@ -333,10 +333,10 @@
         "Political",
         "Legal"
       ],
-      "alert_title": "メタン規制の制度化",
-      "description": "『methane regulation』が過去2年間初出現で119回表現され、1.5℃温暖化抑止に向けた「厳格なメタン削減」が気候政策の重要課題として浮上しています。個別ガス排出の規制が気候目標に直結する科学的認識が高まり、今後、石油・ガス・農業部門への規制的圧力が大幅に強化されるターニングポイントとなるでしょう。",
-      "alert_title_en": "Methane Regulation Institutionalization Begins",
-      "description_en": "Methane regulation emerges as new policy focus for first time in 2 years, with emphasis on 'tough cuts' for 1.5°C targets. This signals regulatory closure on specific greenhouse gases and sectoral compliance pressure ahead."
+      "alert_title": "メタン規制の法制化",
+      "description": "methane regulationが初出で119回言及され、パリ協定「1.5℃以下」達成のための規制強化が具体化。これまで二酸化炭素に集中していた気候政策がメタンを含む多ガス規制へ拡大。エネルギー・農業・廃棄物分野の投資リスク再評価が必要になる。",
+      "alert_title_en": "Methane Regulation Emerges as Climate Policy Focus",
+      "description_en": "Methane regulation appeared 119 times as new topic, signaling policy shift beyond CO2 to multi-gas climate targets, requiring capital reallocation across energy, agriculture, and waste management sectors."
     },
     {
       "type": "EMERGENCE",
@@ -348,10 +348,10 @@
         "Economic",
         "Technological"
       ],
-      "alert_title": "日本の防衛予算の史上最大化",
-      "description": "野村総研のコンテンツから、日本の概算要求が平時としては異例の143兆円規模に達し、金融市場に影響を及ぼしていることが報告されています。防衛費の急増が財政・金融・経済政策に横断的な影響を与え、東アジアの安全保障環境の緊迫化を反映しています。今後、日本の金利・インフレ・産業政策が防衛需要に再編される傾向が加速するでしょう。",
-      "alert_title_en": "Japan's Record Defense Budget Surge",
-      "description_en": "Japan's initial budget request reaches unprecedented 143 trillion yen in peacetime, signaling defense spending escalation affecting financial markets. This reflects heightened East Asian security tension and fiscal reorientation toward military spending."
+      "alert_title": "日本防衛予算最大化",
+      "description": "野村総研レポートで日本の概算要求が過去最大143兆円規模と報道され、平時としては異例の軍事・防衛支出拡大が確認される。金融市場への波及効果も指摘。日本の安全保障体制の根本転換と防衛産業の成長加速が確定的。東アジア軍事支出競争の激化を予感。",
+      "alert_title_en": "Japan's Record 143 Trillion Yen Defense Budget",
+      "description_en": "Japan's unprecedented peacetime defense budget of ~143 trillion yen signals major security posture shift and military-industrial expansion, with implications for East Asian arms competition and capital reallocation."
     },
     {
       "type": "EMERGENCE",
@@ -362,10 +362,10 @@
         "Political",
         "Legal"
       ],
-      "alert_title": "※メタン規制修正ノイズ",
-      "description": "※ノイズの可能性が高い。欧州議会の「Annex修正」に関する動議が反復掲載されており、記者会見資料の重複索引と考えられます。ただし、EU化学物質規制の頻繁な修正は、環境規制の急速な進化を反映しています。",
-      "alert_title_en": "Methane Amendment Procedural Noise",
-      "description_en": "※High noise probability. European Parliament resolution repeats suggest documentation indexing artifacts, though frequent EU regulatory amendments do reflect rapid environmental governance evolution."
+      "alert_title": "EU化学物質規制強化",
+      "description": "European Parliament決議によるAnnex XVII規制改正が初出で114回言及され、有害物質の段階的禁止が法制化段階へ。メタン・プラスチック関連規制の同時展開で、化学・製造業の適合コストが大幅増加。サプライチェーン再構成と資金需要の急増が予見される。",
+      "alert_title_en": "EU Chemical Regulations Intensify Through Annex Amendments",
+      "description_en": "European Parliament amendments to chemical regulations appeared 114 times, signaling accelerated phase-out of hazardous substances, requiring corporate supply chain reconfiguration and substantial compliance capital allocation."
     },
     {
       "type": "EMERGENCE",
@@ -376,23 +376,23 @@
         "Social",
         "Legal"
       ],
-      "alert_title": "AfDの極右政治的勝利",
-      "description": "『victory court』が社会・法律領域で初出現し104回表現され、ドイツ・ザクセン・アンハルト州でのAfD（ドイツのための選択肢）の勝利が報告されています。移民を「非交渉的」とする極右政党の台頭は、欧州民主主義の中道的コンセンサスが崩壊し、極端な主張の主流化を示唆しており、今後のEU結束と民主的規範に対する脅威となります。",
-      "alert_title_en": "Far-Right AfD's Electoral Victory in Germany",
-      "description_en": "AfD victory in German regional elections signals mainstreaming of far-right politics in Europe, with immigration as non-negotiable dividing line. This portends erosion of democratic center and institutional strain within EU framework."
+      "alert_title": "ドイツ極右AFDの州勝利",
+      "description": "ドイツAFD（極右政党）の州議選勝利が初出104回で言及され、移民問題が「非交渉」として強調される。欧州民主主義内部での極右勢力伸張と政策硬直化が顕在化。今後のEU意思決定における統一性低下と民族主義的保護主義の台頭が懸念される。",
+      "alert_title_en": "Germany's AfD State Victory Signals Migration Policy Hardline",
+      "description_en": "Germany's far-right AfD achieved state victories with immigration as 'non-negotiable' centerpiece, signaling deepening populist-nationalist pressure on EU policy cohesion and potential fragmentation of common migration frameworks."
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "site blocking",
-      "mentions": 98,
+      "mentions": 99,
       "categories": [
         "Legal"
       ],
-      "alert_title": "※ウェブサイト技術ノイズ",
-      "description": "※ノイズの可能性が高い。WordPressプラグイン脆弱性、カーボン中立サイト、ミグレーション技術など技術的ノイズが混在しており、『site blocking』というキーワードが実質的な兆候ではなく、検索エンジンの分類エラーと見られます。",
-      "alert_title_en": "Site Blocking Technical Noise",
-      "description_en": "※High noise probability. Mixed technical articles on WordPress vulnerabilities and migration infrastructure suggest keyword classification error rather than substantive policy trend."
+      "alert_title": "サイト遮蔽と法的規制",
+      "description": "※ノイズの可能性が高い。site blockingが初出99回ですが、実質内容が不明確。円形経済パイロット・テクス州裁判所関連など無関係なニュースが混在し、AI検出の「サイト遮蔽」という法的概念化が不完全。検索語の誤マッチングが疑われる。",
+      "alert_title_en": "Site Blocking Legal Framework Unclear",
+      "description_en": "※High noise probability. 'Site blocking' appeared 99 times but mixed unrelated articles (circular economy pilot, Texas court venues), indicating semantic misdetection rather than coherent legal trend."
     },
     {
       "type": "EMERGENCE",
@@ -402,55 +402,59 @@
       "categories": [
         "Environmental"
       ],
-      "alert_title": "循環経済への戦略的転換",
-      "description": "『insights climate』が環境領域で初出現し91回表現され、プラスチック廃棄物から清潔エネルギー、パッケージング産業の汚染対策まで、循環経済への戦略的転換が可視化されています。企業のESG報告書と廃棄物管理・リサイクル技術が統合的に提示されており、産業界全体が線形経済から循環モデルへの実装フェーズに入ったことを示唆しています。",
-      "alert_title_en": "Circular Economy Strategic Transition Underway",
-      "description_en": "Circular economy insights surge across environmental discourse, linking plastic waste, clean energy pathways, and packaging industry transformation. This signals industry-wide shift from linear to circular business models in implementation phase."
+      "alert_title": "気候洞察の知識化",
+      "description": "※ノイズの可能性が高い。insights climateが初出91回ですが、記事タイトルが「Practice Leader Insights」「California Fair Lending」など気候と無関係なコンテンツを含む。検索キーワードの複合マッチングが過度に広がり、実質的な気候洞察トレンドを反映していない。",
+      "alert_title_en": "Climate Insights Topic Detection Issue",
+      "description_en": "※High noise probability. 'Insights climate' appeared 91 times but mixed irrelevant articles on lending compliance and legal practice, indicating keyword combination artifact rather than coherent climate knowledge trend."
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "digital expropriation",
-      "mentions": 85,
+      "mentions": 87,
       "categories": [
         "Economic",
         "Technological",
         "Legal"
       ],
-      "alert_title": "デジタル資産の法的再編",
-      "description": "『digital expropriation』が経済・技術・法律領域で初出現し85回表現され、デジタル資産の権利・ファクタリング・AIプラットフォームの所有構造が法的に再編されています。個人データ・企業資産・AI学習データなどの権利関係が従来の枠組みでは対応できなくなり、新たな法的フレームワークの模索が始まったことを示唆しており、今後の知的財産権・データ主権の再定義が避けられません。",
-      "alert_title_en": "Digital Asset Legal Restructuring",
-      "description_en": "Digital expropriation emerges in economic-legal discourse, reflecting struggle to define rights over digital assets, AI training data, and platform economies. This signals breakdown of traditional IP frameworks requiring new regulatory architecture."
+      "alert_title": "デジタル収用と経済権",
+      "description": "digital expropriationが初出87回言及され、DX化過程での資産・データ権の議論が浮上。ファクタリング・医療ICT・AI導入を通じた資本再配分と権利変化が焦点。今後、発展途上国を中心にデータソブリンティと「デジタル収用」への規制論が台頭する見通し。",
+      "alert_title_en": "Digital Expropriation Emerges in AI-DX Context",
+      "description_en": "Digital expropriation appeared 87 times, reflecting emerging policy discourse on data sovereignty and capital redistribution through DX, particularly in developing economies, signaling future regulatory frameworks addressing tech-enabled asset appropriation."
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "dixon delivers",
-      "mentions": 79,
+      "mentions": 80,
       "categories": [
         "Political",
         "Environmental"
       ],
-      "alert_title": "※ホーマー・ディクソン多重危機論",
-      "description": "※ノイズの可能性が高い。Thomas Homer-Dixonの講演が6回反復掲載されており、ビクトリア・フォーラム関連の重複索引と考えられます。ただし、『polycrisis』（多重危機）という概念が学術・政策レベルで台頭していることは実質的兆候であり、同時多発する複合的グローバルリスクへの知的対応が求められていることを示唆しています。",
-      "alert_title_en": "Homer-Dixon Polycrisis Discourse",
-      "description_en": "※Moderate noise probability. Repeated Victoria Forum presentation suggests indexing duplication, but 'polycrisis' concept surge indicates genuine intellectual turn toward simultaneous global risk frameworks in policy discourse."
+      "alert_title": "ホマー・ディクソン多危機論",
+      "description": "Thomas Homer-Dixonのpolycrissi演説がVictoria Forumで初出80回言及。複数危機の同時発生と相互連鎖が政策研究層に認識拡大。グローバルリスク・ガバナンス理論が学術から政治実装への転換点を迎える。多層的危機への制度対応能力の限界が顕在化する見通し。",
+      "alert_title_en": "Homer-Dixon Polycrisis Framework Gains Policy Traction",
+      "description_en": "Thomas Homer-Dixon's polycrisis concept appeared 80 times at Victoria Forum, signaling academic-to-policy translation of multi-crisis theory and highlighting institutional capacity gaps in simultaneous crisis management."
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "delivers victoria",
-      "mentions": 79,
+      "mentions": 80,
       "categories": [
         "Political",
         "Environmental"
-      ]
+      ],
+      "alert_title": "ビクトリア・フォーラム重要化",
+      "description": "Victoria Forumが初出80回言及され、政治・環境課題の横断的議論の場として機能。北米の知識層による危機認識共有と政策提言の発信源化。今後、主流メディアと政策コミュニティの相互参照点としてのシンクタンク型フォーラムの重要性が増す見通し。",
+      "alert_title_en": "Victoria Forum Emerges as Cross-Sector Policy Hub",
+      "description_en": "Victoria Forum appeared 80 times, establishing itself as nexus for political-environmental discourse, signaling increasing role of think-tank conferences in policy consensus-building among North American leadership."
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "victoria forum",
-      "mentions": 79,
+      "mentions": 80,
       "categories": [
         "Political",
         "Environmental"
@@ -460,7 +464,7 @@
       "type": "EMERGENCE",
       "level": "high",
       "topic": "forum plenary",
-      "mentions": 79,
+      "mentions": 80,
       "categories": [
         "Political",
         "Environmental"
@@ -470,7 +474,7 @@
       "type": "EMERGENCE",
       "level": "high",
       "topic": "plenary polycrisis",
-      "mentions": 79,
+      "mentions": 80,
       "categories": [
         "Political",
         "Environmental"
