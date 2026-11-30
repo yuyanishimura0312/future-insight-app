@@ -1,265 +1,6 @@
 [
   {
     "alert_type": "NEW_CONTEXT",
-    "title": "空間マルチオミクスによる腫瘍転移メカニズムの新視点",
-    "description": "単一細胞レベルの空間マルチオミクス解析により、従来あまり注目されていなかった「境界ストレスニッチ」という新たな腫瘍微小環境の概念を提唱している。これはがん転移機構の理解に新たなパラダイムをもたらす可能性がある。",
-    "significance": "high",
-    "field": "自然科学",
-    "paper_title": "Single cell spatial multi omics reveals boundary stress niche promotes lymph node metastasis in endometrial cancer",
-    "paper_title_ja": "単一細胞空間マルチオミクスが明かす境界ストレスニッチが子宮体がんリンパ節転移を促進するメカニズム",
-    "paper_url": "https://doi.org/10.5281/zenodo.23319763",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "液体生検におけるクロマチン構造情報の活用",
-    "description": "細胞遊離DNAのクロマチン組織化パターンをがん診断の新しいバイオマーカーとして活用する新しい視点であり、液体生検による非侵襲的がん診断に新たな方向性を示している。クロマチン動態とがん発症の関連性という新たな文脈を開拓している。",
-    "significance": "high",
-    "field": "自然科学",
-    "paper_title": "Analysis of cell-free DNA for cancer diagnostics using liquid biopsies",
-    "paper_title_ja": "液体生検を用いたがん診断のための細胞遊離DNA解析",
-    "paper_url": "https://doi.org/10.5526/err-00042900",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "マルチマテリアル3Dプリンティングとバイオミメティクス製造への新パラダイム",
-    "description": "本論文は、空間的に異なる粘弾性特性を持つ軟質材料を3Dプリンティングで直接製造可能にすることで、従来の材料加工では実現困難だった生物模倣複合構造の設計・製造パラダイムを開拓している。マルチマテリアル製造と材料科学の統合により、新たな機械工学の研究領域を創成している。",
-    "significance": "high",
-    "field": "工学",
-    "paper_title": "3D Printing of Soft Composites with Tunable Visco-Hyperelastic Properties",
-    "paper_title_ja": "制御可能な粘弾性超弾性特性を有する軟質複合材料の3Dプリンティング",
-    "paper_url": "https://doi.org/10.7273/000007857",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "生成AI認知的限界と芸術鑑賞の学際的統一フレームワーク",
-    "description": "本論文は、生成AIが人間の認知プロセスに引き起こす計算的障害を、逆強化学習と芸術的鑑賞の理論で統一する革新的なアプローチを提案している。これは認知神経科学、機械学習、哲学美学を融合させた従来にない文脈を開拓し、AI倫理と人間中心設計の新たな理論的基盤を提供している。",
-    "significance": "high",
-    "field": "工学",
-    "paper_title": "Art as an Algorithmic Virus: Unifying the Generative Crash and AI Value Convergence via Cognitive Affordances",
-    "paper_title_ja": "アルゴリズミック・ウイルスとしての芸術：生成的クラッシュとAI価値収束を認知的アフォーダンスにより統一",
-    "paper_url": "https://doi.org/10.5281/zenodo.19407789",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "ジェンダー関連苦痛への心理療法的対応という新たな臨床実践領域",
-    "description": "過去15年で相談件数が指数関数的に増加しているジェンダー関連苦痛（GRD）に対する、グループ心理療法という集団的・関係的な治療アプローチを探索している。倫理的議論が続く領域における実証的な心理療法効果の検証という、従来にない時代的・臨床的文脈を開拓している。",
-    "significance": "high",
-    "field": "社会科学",
-    "paper_title": "Transformational space: group psychotherapy with young people experiencing gender-related distress",
-    "paper_title_ja": "変容的空間：ジェンダー関連苦痛を経験する若者とのグループ心理療法",
-    "paper_url": "https://doi.org/10.5526/err-00042868",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "男性摂食障害とユング心理学による深層理解という新たな臨床視点",
-    "description": "従来は女性に焦点が当てられてきた摂食障害が、男性でも増加しているという新たな臨床現象に対し、古典的ユング心理学の父子関係論を適用している。男性の身体・食物イメージ問題の無意識的メカニズムを解明する新たな理論的フレームワークを提示している。",
-    "significance": "high",
-    "field": "社会科学",
-    "paper_title": "The devouring Kronos: the impact of father-son relationships on the son’s relationship with food and the body in the Jungian consulting room",
-    "paper_title_ja": "食い尽くすクロノス：父子関係が息子の食物および身体との関係に与える影響に関するユング分析的検討",
-    "paper_url": "https://doi.org/10.5526/err-00042825",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "ソーシャルメディアインフルエンサーによる治療アドヒアランス促進という新しい公衆衛生戦略",
-    "description": "治療アドヒアランスという重大な公衆衛生課題に対して、ソーシャルメディアインフルエンサーという新しい社会的・技術的媒介者を活用する戦略を提案している。デジタル時代の情報流通と医療行動変容の新しい関係性を示唆する、従来にない文脈の研究領域。",
-    "significance": "high",
-    "field": "社会科学",
-    "paper_title": "The Role of Social Media Influencers in Promoting Therapeutic Compliance: Implications for Public Health Policy",
-    "paper_title_ja": "治療アドヒアランス促進におけるソーシャルメディアインフルエンサーの役割：公衆衛生政策への含意",
-    "paper_url": "https://openalex.org/W7137590217",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "集団ブリコラージュによる大学ガバナンス再構築という新たな高等教育改革モデル",
-    "description": "高等教育の大規模な構造変化に直面する際に、既存資源を創意的に再結合して新しいガバナンス形態を創造する「集団ブリコラージュ」概念を、フランスの大学科学施設の具体例で実証している。従来の計画的改革ではなく、適応的・創発的な組織変革プロセスという新しいパラダイムを示唆している。",
-    "significance": "high",
-    "field": "社会科学",
-    "paper_title": "The Role of Collective Bricolage in Creating University Governance Structures: The Example of the Galileo Observatory",
-    "paper_title_ja": "大学ガバナンス構造創造における集団ブリコラージュの役割：ガリレオ天文台の事例",
-    "paper_url": "https://openalex.org/W7137681926",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "脱植民地化による文学研究の根本的再構成",
-    "description": "従来のテキスト分析中心の19世紀イギリス文学研究に脱植民地化という新たな政治的・方法論的視点を統合することで、カリキュラムからアーカイブ編成、教育実践まで全体的に組み替える新しい研究文脈を開拓している。奴隷制言説の文学的・制度的構築を問い直す点で、文学研究に新たな規範的方向性を提示している。",
-    "significance": "high",
-    "field": "人文学",
-    "paper_title": "JAMES WILLIAMS AND THE LITERARY AND ARCHIVAL CONSTRUCTION OF SLAVERY",
-    "paper_title_ja": "ジェームス・ウィリアムズと奴隷制の文学的・アーカイブ的構築",
-    "paper_url": "https://doi.org/10.7273/000008415",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "非西洋SF文学からのアンスロポセン論の再考",
-    "description": "中国科学小説を通じてアンスロポセン概念を分析することで、地球的危機についての非西洋的理解と表現様式を初めて体系的に検討する新しい研究領域を開く。従来のアンスロポセン論の欧米中心性を相対化し、文学的多元性を通じた地球的問題の再想像を可能にしている。",
-    "significance": "high",
-    "field": "人文学",
-    "paper_title": "The Representation of the Anthropocene in Contemporary Chinese Science Fiction",
-    "paper_title_ja": "現代中国SF小説におけるアンスロポセンの表現",
-    "paper_url": "https://doi.org/10.17638/03195264",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "帝国的権力関係における人種分類の歴史的不安定性",
-    "description": "南アフリカのギリシャ系コミュニティの事例を通じて、白人性という分類カテゴリーが不断に交渉・変動する歴史的構成物であることを実証する。従来の人種研究における固定的な分類法に対する根本的な問い直しを提示し、帝国的空間における複雑な権力関係と主体形成を新たに照らし出している。",
-    "significance": "high",
-    "field": "人文学",
-    "paper_title": "\"Swarthy not quite types”: whiteness, Greek migration and empire in southern Africa, 1860 - 1945",
-    "paper_title_ja": "「黒くもなく完全な類型でもない」：白人らしさ、ギリシャ移民と帝国主義の南アフリカ、1860-1945年",
-    "paper_url": "https://doi.org/10.18743/pub.00057506",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "児童を中心とした中世社会理解の再構成",
-    "description": "児童を考古学的な主体として初めて本格的に位置付けることで、従来の成人中心的な中世社会像を根本から組み替える新しい方法論を提示している。生物考古学の手法を通じて児童の生きられた経験を検証することで、社会史研究における年齢軸の新たな重要性を示唆している。",
-    "significance": "high",
-    "field": "人文学",
-    "paper_title": "A Bioarchaeological Understanding of the Lifecycle Identity and Lived Experiences of Children During the Early Medieval Period in Southeast England",
-    "paper_title_ja": "初期中世南東イングランドにおける子どもの生活史と生きられた経験の生物考古学的理解",
-    "paper_url": "https://doi.org/10.17030/uclan.thesis.00059168",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "退廃主義における女性執筆者のクィア・妖精譚の発見",
-    "description": "ルネ・ヴィヴィアンとアルシア・ガイルスの退廃的妖精譚を初めて体系的に検討することで、19世紀末の女性執筆者によるジェンダー・セクシュアリティの転覆的表現に新たな文学史的地位を付与する。従来の文学正典からの周辺的位置を脱却させ、クィア文学史における重要な先駆的実践として再評価する新しい研究文脈を開拓している。",
-    "significance": "high",
-    "field": "人文学",
-    "paper_title": "The Decadent Fairy Tale: Queering the Othered Body, 1880-1920",
-    "paper_title_ja": "退廃的妖精譚：化された身体をクィアリングする、1880-1920年",
-    "paper_url": "https://doi.org/10.25602/gold.00040432",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "AI時代の創作における政治的抵抗の新しい理論的脈絡",
-    "description": "大規模言語モデルとの協働実践における創造的抵抗という問題設定は、ポストデジタル批評において従来の権力・テクノロジー批評を超えた新たなパラダイムを構築しています。企業的ヘゲモニーに対する具体的な創作的実践との結合は、理論と実践の統合という新地平を開いています。",
-    "significance": "high",
-    "field": "芸術",
-    "paper_title": "Writing against the machine: Postdigital resistance in LLM collaboration",
-    "paper_title_ja": "機械に抗う執筆：LLM協働におけるポストデジタル的抵抗",
-    "paper_url": "https://openalex.org/W7166964392",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
-    "title": "美術史機構化と帝国主義的搾取の直接的統合分析",
-    "description": "美術機関の発展とコレクション形成の歴史を明示的に奴隷制度と帝国主義的搾取の構造と関連付ける分析は、美術史の根本的な脱中心化と批評的刷新を示唆しています。従来の美術史と倫理的・歴史的責任性を直結させるアプローチは分野的パラダイムシフトの可能性を秘めています。",
-    "significance": "high",
-    "field": "芸術",
-    "paper_title": "Long shadows in the gallery: George Watson Taylor as collector, connoisseur and slave-owner",
-    "paper_title_ja": "ギャラリーに落とされた長い影：コレクター、目利き、奴隷所有者としてのジョージ・ワトソン・テイラー",
-    "paper_url": "https://openalex.org/W7164452212",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "CROSS_FIELD",
-    "title": "生物学的メカニズムと工学的応用の融合：細胞力学と組織工学",
-    "description": "内膜癌の空間的マルチオミクスによる境界ストレスニッチの発見と、3D印刷による軟複合材料の粘弾性特性制御が、生物学的応力応答と工学的材料設計の新たな統合領域を開く。細胞力学の理解が生体模倣材料開発に直結する可能性。",
-    "significance": "high",
-    "related_fields": [
-      "自然科学",
-      "工学"
-    ],
-    "field": "横断",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "CROSS_FIELD",
-    "title": "遺伝学・民族学と社会歴史の接合：移動と隔離の物質的証拠",
-    "description": "ハモン・ミエン民族440ゲノムの分化的フットプリントによる長距離移動と隔離の証拠が、帝国期ロシアのユダヤ人問題や南アフリカでのギリシャ系移民の歴史的分析と新たな対話を生む。遺伝学的データと文献史学の統合による民族移動史の再構成。",
-    "significance": "high",
-    "related_fields": [
-      "自然科学",
-      "人文学"
-    ],
-    "field": "横断",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "CROSS_FIELD",
-    "title": "液体生検による疾患発見と機械学習による臨床意思決定支援の統合",
-    "description": "細胞遊離DNA液体生検による癌診断技術と、機械学習による工学的欠陥検出・意思決定支援システムが、医療診断の自動化・最適化における新たなエコシステムを構築。バイオマーカー解析と予測モデルの融合。",
-    "significance": "high",
-    "related_fields": [
-      "自然科学",
-      "工学"
-    ],
-    "field": "横断",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "CROSS_FIELD",
-    "title": "社会ネットワーク構造と微生物叢の関連性：狩猟採集社会の生物学的証拠",
-    "description": "Agta狩猟採集民の口腔マイクロバイオームが接触ネットワーク構造に形成されるという発見が、社会的相互作用パターンと生物学的共生系の直接的なリンクを示す。人類学と微生物生態学の新しい交差点。",
-    "significance": "high",
-    "related_fields": [
-      "自然科学",
-      "社会科学"
-    ],
-    "field": "横断",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "CROSS_FIELD",
-    "title": "AIとアルゴリズムの芸術的・認識論的再解釈",
-    "description": "「アルゴリズムウイルスとしての芸術」と「LLM協働における脱デジタル的抵抗」が、機械学習システムの創造的・倫理的性質に対する根本的な問い直しを提示。工学的プロセスと人文学的批評の対話。",
-    "significance": "high",
-    "related_fields": [
-      "工学",
-      "芸術"
-    ],
-    "field": "横断",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "CROSS_FIELD",
-    "title": "コレクターシップとコロニアリズムの交差：美術史と権力構造",
-    "description": "ジョージ・ワトソン・テイラーのコレクターとしての美的営為が奴隷制経済と不可分であるという分析が、美術品蒐集の歴史を帝国主義的搾取の物質文化として再定位。芸術・人文学・社会科学の複合的批評。",
-    "significance": "high",
-    "related_fields": [
-      "芸術",
-      "人文学"
-    ],
-    "field": "横断",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "CROSS_FIELD",
-    "title": "セックス・ジェンダーの医学的・心理的・社会的複合アプローチ",
-    "description": "ジェンダー関連心身症に対するグループ心理療法と、父子関係が食と身体に及ぼす心理分析的効果が、セクシュアリティ・身体性・親密性の複合的理解を要請。心理学・社会科学・医学の統合。",
-    "significance": "medium",
-    "related_fields": [
-      "社会科学"
-    ],
-    "field": "横断",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "CROSS_FIELD",
-    "title": "現代中国のSF文学における人新世の表象：民族・歴史・環境の交差",
-    "description": "現代中国SFにおける人新世表象が、ハモン・ミエン民族の長距離移動歴やアンスロポセンの物質文化的批評と相互参照し、非西洋的な環境史・民族史の想像力を問う。文学・環境人文学・民族学の交差。",
-    "significance": "medium",
-    "related_fields": [
-      "人文学"
-    ],
-    "field": "横断",
-    "date": "2026-10-30"
-  },
-  {
-    "alert_type": "NEW_CONTEXT",
     "title": "19世紀イギリス文学研究における脱植民地化パラダイムの開拓",
     "description": "本論文は文学研究、アーカイブ実践、教育方法論を統合的に再構成し、脱植民地化という新たな学的枠組みを展開している。カリキュラムからテキスト編集まで層的に脱植民地化を実行することで、従来の文学研究の前提を根本的に問い直す新たな研究文脈を創出している。",
     "significance": "high",
@@ -6442,5 +6183,253 @@
     ],
     "field": "横断",
     "date": "2026-11-29"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "英文学研究における脱植民地化の系統的枠組み",
+    "description": "19世紀英文学の再検討をカリキュラムからアーカイヴ実践、教育実践に至るまで包括的に脱植民地化する新たな研究文脈を提示している。従来のテキスト中心の文学史に対し、制度的・実践的次元での構造的転換を提唱することで、文学研究のパラダイムシフトの可能性を持つ。",
+    "significance": "high",
+    "field": "人文学",
+    "paper_title": "JAMES WILLIAMS AND THE LITERARY AND ARCHIVAL CONSTRUCTION OF SLAVERY",
+    "paper_title_ja": "ジェームス・ウィリアムズと奴隷制度の文学的・アーカイヴ的構築",
+    "paper_url": "https://doi.org/10.7273/000008415",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "人新世と非西洋SF文学による地球システム的思考の再構成",
+    "description": "人新世という地球規模の現代的課題と中国SF文学を初めて体系的に結合することで、SF研究に非西洋文学的視点をもたらす新たな研究領域を開拓している。東西の知的伝統の統合を通じて、環境人文学に新しい理論的地平を切り開く可能性を有する。",
+    "significance": "high",
+    "field": "人文学",
+    "paper_title": "The Representation of the Anthropocene in Contemporary Chinese Science Fiction",
+    "paper_title_ja": "現代中国SF における人新世の表象",
+    "paper_url": "https://doi.org/10.17638/03195264",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "帝国史における人種カテゴリーの歴史的不安定性の実証",
+    "description": "グローバル南部の具体的な事例を通じて、白性や人種分類が時間的・空間的に不安定であることを帝国史的観点から証明する新たな分析枠組みを提示している。従来の固定的な人種カテゴリーの認識を根本的に問い直し、植民地研究と人種研究の統合的視点を提供する。",
+    "significance": "high",
+    "field": "人文学",
+    "paper_title": "\"Swarthy not quite types”: whiteness, Greek migration and empire in southern Africa, 1860 - 1945",
+    "paper_title_ja": "「浅黒い、まさしくそうではない型」：南アフリカにおける白性、ギリシャ移民と帝国、1860-1945年",
+    "paper_url": "https://doi.org/10.18743/pub.00057506",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "クイア理論によるデカダン文学のジェンダー・セクシュアリティ的再読解",
+    "description": "デカダン的フェアリテールという従来周縁化されていた領域に、クイア理論を応用することで、19-20世紀転換期の女性作家による先進的な性・ジェンダー表現を新たに可視化している。文学史の修正と理論的更新を同時に遂行する新規性を持つ。",
+    "significance": "high",
+    "field": "人文学",
+    "paper_title": "The Decadent Fairy Tale: Queering the Othered Body, 1880-1920",
+    "paper_title_ja": "デカダン的フェアリテール：他者化された身体のクイアリング、1880-1920年",
+    "paper_url": "https://doi.org/10.25602/gold.00040432",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "音楽労働の美学的再評価という新研究領域",
+    "description": "AI導入時代における古典音楽家の労働条件と美的価値の変容を主題とする本論文は、音楽研究と労働研究、テクノロジー研究が交差する新たな問題領域を切り開いている。ライブパフォーマンスの存在論的価値の再定義を促すパラダイムシフト的可能性を持つ。",
+    "significance": "high",
+    "field": "芸術",
+    "paper_title": "Classical Musicians at Work in the Age of AI Revolution: Musical Labour and the Aesthetic Value of Live Performance",
+    "paper_title_ja": "AI革命の時代の古典音楽家の労働：音楽的労働とライブパフォーマンスの美的価値",
+    "paper_url": "https://doi.org/10.1007/978-3-032-41117-4_39",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "デザインフィクションによる領土計画の新理論化",
+    "description": "デザインフィクションを都市計画とイノベーションの新たな実践的道具として理論化する本研究は、計画学とフィクション研究、設計理論の交差領域を新たに開拓している。領土計画における投機的思考の正当性を問い直す新たな枠組みを提示する。",
+    "significance": "high",
+    "field": "芸術",
+    "paper_title": "L’enchantement de la planification territoriale par le design fiction : les cas de Grand Paris et Grand Londres",
+    "paper_title_ja": "デザインフィクションによる領土計画の魅惑：グラン・パリとグレーター・ロンドン",
+    "paper_url": "https://openalex.org/W7140018608",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "デジタル人文学における美術史とAIの相互批判的関係",
+    "description": "コンピュータビジョン技術の発展過程における美術史的知識の役割と限界を批判的に分析する本論文は、美術史学とデジタル技術、機械学習の相互作用を新たな理論領域として確立している。デジタル人文学に新たな次元をもたらす研究である。",
+    "significance": "high",
+    "field": "芸術",
+    "paper_title": "Ground Truth: Art History and the Invention of Computer Vision",
+    "paper_title_ja": "グラウンド・トゥルース：美術史とコンピュータビジョンの発明",
+    "paper_url": "https://doi.org/10.5749/9781452977416",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "生成AIと人文科学の新しい理論的枠組みの構築",
+    "description": "生成AIの計算失敗モード（生成クラッシュ）を逆強化学習と芸術的認識を通じて統一的に説明する理論は、AI研究と認知科学、美学を接続する全く新しいパラダイムを提示している。従来の技術的アプローチとは異なり、人間の認知プロセスとAIの根本的な不整合を理論化し、その解決策を示唆する点で革新的である。",
+    "significance": "high",
+    "field": "工学",
+    "paper_title": "Art as an Algorithmic Virus: Unifying the Generative Crash and AI Value Convergence via Cognitive Affordances",
+    "paper_title_ja": "芸術をアルゴリズムウイルスとして：生成AIのクラッシュとAI価値収束の認知アフォーダンスによる統一",
+    "paper_url": "https://doi.org/10.5281/zenodo.19407789",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "公共保健サービス改革の新たなガバナンス・パラダイム",
+    "description": "協働・参加型アプローチを公共保健イノベーションに実証的に適用し、ユーザー参加型ガバナンスの有効性を示唆している。公共部門でのステークホルダー統合型のイノベーション・マネジメントという新たな実践領域を開拓しており、公共政策研究に新しい方向性をもたらしている。",
+    "significance": "high",
+    "field": "社会科学",
+    "paper_title": "A collaborative and participatory approach to public service innovation: Health sector dynamics and outlook",
+    "paper_title_ja": "公共保健サービスイノベーションへの協働・参加型アプローチ：保健部門のダイナミクスと展望",
+    "paper_url": "https://openalex.org/W7162828992",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "デジタルインフルエンサー活用による公衆衛生介入の新パラダイム",
+    "description": "治療アドヒアランス向上という公衆衛生課題に対し、ソーシャルメディアインフルエンサーという新型の介入主体を導入する。デジタル時代の公衆衛生政策立案に新たな視点をもたらし、従来の医学的・行政的介入方法を超えた創新的なアプローチを示唆している。",
+    "significance": "high",
+    "field": "社会科学",
+    "paper_title": "The Role of Social Media Influencers in Promoting Therapeutic Compliance: Implications for Public Health Policy",
+    "paper_title_ja": "治療コンプライアンス促進におけるソーシャルメディアインフルエンサーの役割：公衆衛生政策への示唆",
+    "paper_url": "https://openalex.org/W7137590217",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "性的多様性に対応する若年層心理支援の臨床的開拓",
+    "description": "性自認関連の苦悩という新興の臨床現象に対し、グループサイコセラピーの適用可能性を探究している。法的・倫理的争点が存在する領域での臨床的実践モデルの開発であり、心理臨床の実践領域を拡大する重要な試みである。",
+    "significance": "high",
+    "field": "社会科学",
+    "paper_title": "Transformational space: group psychotherapy with young people experiencing gender-related distress",
+    "paper_title_ja": "変革的空間：性自認関連の苦悩を経験する若者とのグループサイコセラピー",
+    "paper_url": "https://doi.org/10.5526/err-00042868",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "農村-都市移住児童の教育格差解消への新視点",
+    "description": "中国の特定の社会層である農村から都市への移住児童を対象に、家庭読み書き環境と両親の教育期待という家族要因が学習成果に及ぼす影響を実証的に分析している。グローバル南の移住児童教育という新興課題への実践的な知見をもたらし、教育格差研究に新たな地域的・文脈的視点をもたらしている。",
+    "significance": "high",
+    "field": "社会科学",
+    "paper_title": "Bridging the Gap in Reading Skills: The Role of Home Literacy Environment and Parental Expectations in Chinese Rural-to- Urban Migrant Children",
+    "paper_title_ja": "読み書き能力の格差解消：中国農村から都市への移住者の子どもにおける家庭読み書き環境と両親の期待の役割",
+    "paper_url": "https://doi.org/10.17638/03194761",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "腫瘍微環境における空間的ニッチ概念の新規展開",
+    "description": "単一細胞空間マルチオミクスにより「境界ストレスニッチ」という腫瘍転移の新規メカニズムを提示している。従来の腫瘍微環境研究では中心領域に着目してきたが、本研究は境界領域を新たな治療標的として位置づける。これは腫瘍生物学における空間的理解のパラダイムシフトを示唆している。",
+    "significance": "high",
+    "field": "自然科学",
+    "paper_title": "Single cell spatial multi omics reveals boundary stress niche promotes lymph node metastasis in endometrial cancer",
+    "paper_title_ja": "単一細胞空間マルチオミクスは子宮内膜癌のリンパ節転移を促進する境界ストレスニッチを明らかにする",
+    "paper_url": "https://doi.org/10.5281/zenodo.23319763",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "修飾RNAリガンド開発による糖質認識生物学の新展開",
+    "description": "2'-修飾RNAの指向進化による高親和性RNAリガンド開発は、従来のペプチド・小分子リガンド開発を補完する新規手法領域を開拓している。多価糖質相互作用の生物学的原理に基づく合理的リガンド設計は、感染症・細胞認識研究に新方向性を提供する。",
+    "significance": "high",
+    "field": "自然科学",
+    "paper_title": "Directed Evolution of Multivalent 2'-Modified RNA Towards Protein Targets",
+    "paper_title_ja": "タンパク質標的に向けた多価2'-修飾RNA指向進化",
+    "paper_url": "https://doi.org/10.48617/etd.1645",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "NEW_CONTEXT",
+    "title": "社会ネットワークと微生物エコロジーの統合研究領域",
+    "description": "狩猟採集民の社会接触ネットワーク構造が口腔マイクロバイオーム構成を決定することを実証し、文化人類学と微生物生態学の融合新領域を開拓している。これまでマイクロバイオーム研究は生物学的要因に着目してきたが、本研究は社会構造の微生物プラスチシティへの影響を示す新パラダイムを提示する。",
+    "significance": "high",
+    "field": "自然科学",
+    "paper_title": "Agta hunter-gatherer oral microbiomes are shaped by contact network structure",
+    "paper_title_ja": "アグタ狩猟採集民の口腔マイクロバイオームは接触ネットワーク構造によって形成される",
+    "paper_url": "https://doi.org/10.5281/zenodo.6338840",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "CROSS_FIELD",
+    "title": "AI・機械学習と芸術・美学の融合",
+    "description": "「Art as an Algorithmic Virus」（工学、novelty:8）と「Ground Truth: Art History and the Invention of Computer Vision」（芸術、novelty:8）が、従来の芸術批評と計算機科学を直結させる新しい分野を形成している。AIが美的価値判断と歴史的解釈に介入する根本的な問い直しが発生している。",
+    "significance": "high",
+    "related_fields": [
+      "工学",
+      "芸術"
+    ],
+    "field": "横断",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "CROSS_FIELD",
+    "title": "デジタル技術と建築・文化遺産の保存",
+    "description": "「Digitally aided documentation and analysis of historic Iraqi architecture」（人文学、novelty:6）と「Reading Lilong: a postcolonial approach to typology」（芸術、novelty:7）、さらに「L'enchantement de la planification territoriale par le design fiction」（芸術、novelty:8）が、デジタル・ツールによる歴史的空間の再解釈と批評的参与という新しい実践領域を開いている。",
+    "significance": "high",
+    "related_fields": [
+      "人文学",
+      "芸術",
+      "工学"
+    ],
+    "field": "横断",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "CROSS_FIELD",
+    "title": "人文・社会科学における現代中国の表象と経験",
+    "description": "「The Representation of the Anthropocene in Contemporary Chinese Science Fiction」（人文学、novelty:7）と「All time, no time: the post-socialist rhetoric and embodied experiences of working temporalities in urban China」（芸術、novelty:7）が、文学・文化表象と実際の身体経験を並置して、中国の近代化と時間性の再定義を検証する統合的視点を形成している。",
+    "significance": "high",
+    "related_fields": [
+      "人文学",
+      "芸術"
+    ],
+    "field": "横断",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "CROSS_FIELD",
+    "title": "女性・性・身体性の歴史的再検討",
+    "description": "「The Decadent Fairy Tale: Queering the Othered Body」（人文学、novelty:7）と「Posthuman Beauty and Epistemic Eros」（芸術、novelty:7）が、19世紀から現代にかけてジェンダー・身体・美学の交差を問い直す新しい解釈枠組みを構築している。",
+    "significance": "medium",
+    "related_fields": [
+      "人文学",
+      "芸術"
+    ],
+    "field": "横断",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "CROSS_FIELD",
+    "title": "公衆衛生とソーシャルメディア・行動科学の新しい連携",
+    "description": "「The Role of Social Media Influencers in Promoting Therapeutic Compliance」（社会科学、novelty:7）が、デジタル・プラットフォームを通じた行動変容と医療政策の実装という、従来型の保健学を超えた領域を開いている。",
+    "significance": "medium",
+    "related_fields": [
+      "社会科学"
+    ],
+    "field": "横断",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "CROSS_FIELD",
+    "title": "マイクロスケール材料工学と製造技術の融合",
+    "description": "「Development of Passive Battery Thermal Management Systems Using Micro-encapsulated Phase Change Materials」（工学、novelty:6）、「3D Printing of Soft Composites with Tunable Visco-Hyperelastic Properties」（工学、novelty:7）、および「Simulation and process validation of metal-polymer-composite」（工学、novelty:6）が、異なるスケールと材料特性の統合制御による新しい製造パラダイムを示唆している。",
+    "significance": "medium",
+    "related_fields": [
+      "工学"
+    ],
+    "field": "横断",
+    "date": "2026-11-30"
+  },
+  {
+    "alert_type": "CROSS_FIELD",
+    "title": "サーヴェイランス・倫理・デザインの複合領域",
+    "description": "「Self-censorship in Saudi cinema: aesthetics and representations」（芸術、novelty:7）と「All time, no time: working temporalities in urban China」（芸術、novelty:7）が、政治的抑圧とメディア美学の関係性を再検証し、表現の自由と美的戦略の新しい関係を示している。",
+    "significance": "medium",
+    "related_fields": [
+      "芸術",
+      "人文学"
+    ],
+    "field": "横断",
+    "date": "2026-11-30"
   }
 ]
