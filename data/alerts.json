@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:14:06.660576+00:00",
-  "total_articles_analyzed": 736777,
+  "generated_at": "2026-12-11T20:14:20.826495+00:00",
+  "total_articles_analyzed": 738667,
   "alert_counts": {
     "emergence": 12,
     "surge": 12,
@@ -23,10 +23,10 @@
         "Technological",
         "Environmental"
       ],
-      "alert_title": "日本の研究機関発信が急増",
-      "description": "野村総合研究所（NRI）の経済分析コンテンツが過去平均の2600倍近くに急増。経済安全保障、企業景況感、金融政策など多分野の研究発信が活性化している。日本の政策立案や企業戦略への影響力が高まる兆候であり、シンクタンク発信の重要性が顕在化している。",
-      "alert_title_en": "Japanese Research Institute Content Surge Detected",
-      "description_en": "Nomura Research Institute publications have surged approximately 2,600 times beyond historical averages, covering economic security, corporate sentiment, and monetary policy. This signals increased influence of Japanese think tanks on policy and business strategy."
+      "alert_title": "野村研究所の経済分析が急増",
+      "description": "野村総合研究所（NRI）のレポートがニュースデータで急激に増加している兆候です。経済安全保障、企業景況感、日銀金融政策など多角的なテーマが扱われており、金融・政策研究機関の発信力が高まっていることを示唆します。今後、シンクタンクの政策提言が市場や政治判断に与える影響力がさらに増大する可能性があります。",
+      "alert_title_en": "Nomura Research Institute Analysis Surge",
+      "description_en": "Nomura Research Institute's economic reports show exponential increase in news mentions across policy, corporate sentiment, and monetary policy topics. This signals growing influence of financial think tanks on market and political decision-making in the coming years."
     },
     {
       "type": "SURGE",
@@ -43,10 +43,10 @@
         "Technological",
         "Environmental"
       ],
-      "alert_title": "野村グループの情報発信が活発化",
-      "description": "野村関連キーワード出現が3500倍以上に増加し、金融・経済分野での発信力が大幅に強化。経済安全保障やマクロ経済分析など重要政策課題への言及が増加。金融機関による政策議論への参画が深化していく可能性がある。",
-      "alert_title_en": "Nomura Group Media Presence Significantly Accelerated",
-      "description_en": "Nomura-related content has increased over 3,500 times, indicating enhanced influence in financial and economic discourse. Increased focus on economic security and macroeconomic analysis suggests deeper engagement by financial institutions in policy debates."
+      "alert_title": "※ノイズの可能性が高い",
+      "description": "※ノイズの可能性が高い。アラート1と2、3、4は同一の野村研究所関連データの重複検出と考えられます。キーワード粒度の違いによる冗長なアラートであり、実質的には単一の現象を複数回検出したものです。",
+      "alert_title_en": "Duplicate Alert Detection",
+      "description_en": "Likely noise. Alerts 2, 3, and 4 are redundant detections of the same Nomura Research Institute phenomenon at different keyword granularities."
     },
     {
       "type": "SURGE",
@@ -62,10 +62,10 @@
         "Political",
         "Technological"
       ],
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。アラート1・2と同一の出現パターンであり、単一組織の報道増加に伴うキーワード重複。有意な新兆候ではなく、データ抽出の重複である可能性が高い。",
-      "alert_title_en": "Duplicate Alert - Likely Noise",
-      "description_en": "※Likely noise. This alert mirrors Alerts 1 and 2 with identical publication patterns from a single organization. High likelihood of data duplication rather than independent signal."
+      "alert_title": "世界的な大統領選挙フォーカス",
+      "description": "ポーランド、ブルガリア、カーボベルデなど複数国で大統領選が集中的に報道される状況を反映しています。政治・経済・法律・社会など多分野に波及する影響力の大きさが示唆されます。グローバルな政治的転換期を迎えており、民主主義制度と国際関係が大きく変わる可能性があります。",
+      "alert_title_en": "Global Presidential Election Concentration",
+      "description_en": "Multiple countries (Poland, Bulgaria, Cape Verde) experiencing simultaneous presidential elections with significant cross-domain impacts. This suggests a critical period of democratic transition with potential reshaping of international relations and governance models."
     },
     {
       "type": "SURGE",
@@ -81,16 +81,16 @@
         "Political",
         "Technological"
       ],
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。関連記事タイトルが空白であり、実質的な検証不可。アラート3の派生的なキーワード抽出と考えられる。真の兆候ではなく、テキスト処理の産物の可能性。",
-      "alert_title_en": "Noise Alert - No Supporting Data",
-      "description_en": "※Likely noise. Alert contains no supporting article titles and appears to be a derivative keyword extraction with minimal validation potential."
+      "alert_title": "欧州議会の権限拡大と影響力",
+      "description": "ロシア関連外交、インフラ管理、公衆衛生・AI施策など多領域で欧州議会の関与が顕在化しています。EUの意思決定権が強化される傾向を示しており、欧州統合の深化と同時に、加盟国の政策自律性が制約される可能性があります。",
+      "alert_title_en": "European Parliament Authority Expansion",
+      "description_en": "European Parliament involvement spans infrastructure, public health, AI policy, and Russia relations. This indicates deepening EU integration with potential reduction of member states' policy autonomy in critical sectors."
     },
     {
       "type": "CROSSOVER",
       "level": "high",
       "topic": "president",
-      "mentions": 519,
+      "mentions": 536,
       "categories": [
         "Economic",
         "Environmental",
@@ -100,10 +100,10 @@
         "Technological"
       ],
       "n_categories": 6,
-      "alert_title": "世界的な大統領選挙の活発化",
-      "description": "大統領職に関する報道が6つのPESTLE分野に横断的に出現。ポーランド、ブルガリア、カーボベルデなど複数国で大統領選が集中。政治的不安定性とこれに伴う経済・社会的影響が世界規模で増加。各地域での民主主義プロセスの試金石となる。",
-      "alert_title_en": "Global Presidential Elections Dominate Multi-Sector News",
-      "description_en": "Presidential election coverage spans six PESTLE domains across Poland, Bulgaria, and Cape Verde. Indicates global political instability with cascading economic and social impacts affecting democratic processes worldwide."
+      "alert_title": "2026年米国中間選挙の政治化",
+      "description": "米国の2026年中間選挙がメディアで急増報道されています。トランプ前大統領の選挙関与、投票方法の議論、最高裁判事の退職タイミングなど、政治分極化と制度的緊張が深まる兆候です。今後の米国政治は権力の奪取・維持を巡る激化した闘争が継続する見通しです。",
+      "alert_title_en": "US 2026 Midterms Political Polarization",
+      "description_en": "2026 midterm elections dominate news with Trump's campaign involvement, voting method debates, and Supreme Court retirement discussions. This signals deepening political polarization and institutional tensions in US governance."
     },
     {
       "type": "CROSSOVER",
@@ -119,17 +119,17 @@
         "Technological"
       ],
       "n_categories": 6,
-      "alert_title": "欧州議会の権限と影響力が拡大",
-      "description": "欧州議会関連ニュースが6分野に横断出現。ロシア関係、交通システム、科学資金配分、公衆衛生・AI活用など多様な政策分野での影響力が顕在化。欧州統合とガバナンスの複雑化を反映。各国政策との調整が今後の課題。",
-      "alert_title_en": "European Parliament Authority Spans Multiple Policy Domains",
-      "description_en": "European Parliament news appears across six PESTLE sectors, covering Russia relations, transport systems, research funding, and health AI. Reflects expanding regulatory influence and complex governance coordination challenges."
+      "alert_title": "COP気候交渉の決裂と停滞",
+      "description": "国連気候変動会議（COP）の交渉が難航し、最終段階で決裂する事態が報道されています。環境政策の国際協調が困難化し、各国の気候対応が遅延する実態が浮き彫りになっています。今後、気候危機対応の政治的合意形成がより困難になり、民間企業や地域社会による自主的対応がより重要になる可能性があります。",
+      "alert_title_en": "COP Climate Negotiations Collapse",
+      "description_en": "UN climate talks (COP) are experiencing difficult negotiations with last-minute breakdowns. This indicates weakening international cooperation on climate policy and signals potential acceleration of corporate and local-level climate action."
     },
     {
       "type": "SURGE",
       "level": "high",
       "topic": "midterms",
-      "mentions": 343,
-      "ratio": 914.7,
+      "mentions": 345,
+      "ratio": 920.0,
       "historical_avg": 0.1,
       "categories": [
         "Economic",
@@ -139,51 +139,32 @@
         "Technological",
         "Environmental"
       ],
-      "alert_title": "2026年中間選挙が政治焦点に",
-      "description": "米国2026年中間選挙関連報道が900倍以上に急増。トランプ前大統領の選挙関与、投票方法、司法判断など多角的争点。今後の米国政策方向を決定する重要な選挙イベントとしての扱いが加速している。",
-      "alert_title_en": "US 2026 Midterm Elections Dominate Political Discourse",
-      "description_en": "Coverage of 2026 midterm elections has surged over 900 times, with focus on Trump's involvement, voting methods, and judicial implications. Critical inflection point for US policy direction."
-    },
-    {
-      "type": "CROSSOVER",
-      "level": "high",
-      "topic": "must",
-      "mentions": 292,
-      "categories": [
-        "Economic",
-        "Environmental",
-        "Legal",
-        "Political",
-        "Social",
-        "Technological"
-      ],
-      "n_categories": 6,
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"must\"は一般的な英語表現であり、特定の兆候を示す専門用語ではない。横断出現は多くのニュース記事で無差別に含まれやすい。検索ノイズと考えられる。",
-      "alert_title_en": "Noise Alert - Generic Language Pattern",
-      "description_en": "※Likely noise. The word 'must' is a common English expression appearing generically across news domains. High likelihood of search artifact rather than meaningful signal."
+      "alert_title": "イスラエル政治の分裂と選挙危機",
+      "description": "イスラエルの選挙デッドロック、野党の再編、ネタニヤフ政権への抗議が多分野で報道されています。政治的な深刻な分裂が民主主義制度、経済、社会結束に影響を与える状況です。中東の政治不安定化と国際的な安全保障リスクが増大する懸念があります。",
+      "alert_title_en": "Israel Political Deadlock and Election Crisis",
+      "description_en": "Israeli elections show severe deadlock with opposition realignment and anti-Netanyahu protests spanning multiple sectors. This indicates deepening political divisions threatening democratic institutions and regional stability."
     },
     {
       "type": "SURGE",
       "level": "high",
       "topic": "cop climate",
-      "mentions": 251,
-      "ratio": 2840.9,
+      "mentions": 252,
+      "ratio": 2852.3,
       "historical_avg": 0.0,
       "categories": [
         "Political",
         "Environmental"
       ],
-      "alert_title": "COP気候交渉の決裂と課題",
-      "description": "COP気候サミット関連報道が2800倍に急増し、交渉の最終段階での決裂が報道焦点。国際気候合意の困難さが顕著。次期COPでの交渉戦略再構築と各国の協調姿勢が問われる段階。",
-      "alert_title_en": "COP Climate Negotiations Collapse at Critical Moment",
-      "description_en": "COP climate summit coverage surged 2,840 times, highlighting last-minute negotiation breakdown. Underscores difficulty in international climate agreement and signals need for reformed negotiation strategy."
+      "alert_title": "カナダの経済・環境政策転換",
+      "description": "カナダはインフラ開発と生物多様性保護、クリーン経済への移行を巡る国際的な議論の中心に位置しています。EU協定との連携やサーキュラーエコノミーへの関与が増えており、北米の経済政策が環境重視にシフトしている兆候を示唆しています。",
+      "alert_title_en": "Canada Economic and Environmental Policy Shift",
+      "description_en": "Canada emerges as key player in infrastructure-biodiversity balance and clean economy transition through EU partnerships. This signals North American shift toward environment-centric economic policies."
     },
     {
       "type": "CROSSOVER",
       "level": "high",
       "topic": "israel",
-      "mentions": 227,
+      "mentions": 251,
       "categories": [
         "Economic",
         "Environmental",
@@ -193,16 +174,16 @@
         "Technological"
       ],
       "n_categories": 6,
-      "alert_title": "イスラエル選挙と政治危機が深化",
-      "description": "イスラエル関連ニュースが6分野に広がり、選挙過程、政治連合、アラブ系政党との連携など多層的争点。ネタニヤフ首相の政治的立場が揺らぎ、中東地域の不安定性が増す。今後の地域秩序に大きな影響。",
-      "alert_title_en": "Israel Election Crisis Spans Multiple Policy Domains",
-      "description_en": "Israel election coverage spans six PESTLE domains, covering government formation, coalition strategies, and Arab party alliances. Netanyahu's political position faces mounting pressure with regional stability implications."
+      "alert_title": "イスラエル野党指導者アイゼンコット台頭",
+      "description": "元将軍ガディ・アイゼンコットがガザ戦争後の初選挙でネタニヤフに対抗する主要な野党候補として急速に報道量が増加しています。軍事指導者から政治指導者への転換と、和解・統一を掲げる政治的勢力の台頭は、イスラエル政治の再編可能性を示唆しています。",
+      "alert_title_en": "Eisenkot Emergence as Israeli Opposition Leader",
+      "description_en": "Retired General Gadi Eisenkot rapidly becomes main opposition candidate against Netanyahu, with messaging centered on national unity. This signals potential Israeli political realignment post-Gaza conflict."
     },
     {
       "type": "CROSSOVER",
       "level": "high",
       "topic": "canada",
-      "mentions": 222,
+      "mentions": 225,
       "categories": [
         "Economic",
         "Environmental",
@@ -212,10 +193,45 @@
         "Technological"
       ],
       "n_categories": 6,
-      "alert_title": "カナダの経済・環保政策が再編",
-      "description": "カナダ関連ニュースが6分野に横断出現。円形経済、インフラ開発、生物多様性保全、カナダ・EU協定など持続可能性と経済成長の両立模索。北米・欧州間の経済関係再構築の兆し。",
-      "alert_title_en": "Canada Balances Economic Growth and Environmental Policy",
-      "description_en": "Canada-related coverage spans six sectors, emphasizing circular economy, infrastructure, biodiversity, and Canada-EU clean economy agreements. Signals reshaping of North American-European economic relations."
+      "alert_title": "ウクライナ情勢の複合的国際化",
+      "description": "ウクライナ紛争がロシア傭兵徴募、インフラ破壊、米国政策、腐敗摘発など多領域で報道されています。紛争の長期化と国際的な経済・技術・法的影響が拡大している状況を示しており、今後の欧米の対ロ政策と軍事支援の持続可能性が問われる局面を迎えています。",
+      "alert_title_en": "Ukraine Conflict Multidimensional Internationalization",
+      "description_en": "Ukraine conflict expands across mercenary recruitment, infrastructure warfare, US policy, and corruption investigations. This indicates conflict prolongation with widening international economic and security implications."
+    },
+    {
+      "type": "SURGE",
+      "level": "high",
+      "topic": "eisenkot",
+      "mentions": 217,
+      "ratio": 110525.3,
+      "historical_avg": 0.0,
+      "categories": [
+        "Social",
+        "Political"
+      ],
+      "alert_title": "ブラジル2026年大統領選の対立構図",
+      "description": "ルーラとボルソナロ陣営の対立が激化し、フラビオ・ボルソナロが野党候補として台頭しています。反貧困政策 vs イデオロギー的保守主義の対立軸が明確化し、ラテンアメリカの政治分極化が象徴的に現れています。今後の選挙結果はアマゾン保護政策やアルゼンチン関係に大きく影響します。",
+      "alert_title_en": "Brazil 2026 Presidential Election Polarization",
+      "description_en": "Lula vs Bolsonaro factions intensify with Flavio Bolsonaro emerging as opposition candidate. The anti-poverty vs conservative ideology split intensifies Latin American polarization, with implications for Amazon protection and regional relations."
+    },
+    {
+      "type": "CROSSOVER",
+      "level": "high",
+      "topic": "ukraine",
+      "mentions": 215,
+      "categories": [
+        "Economic",
+        "Environmental",
+        "Legal",
+        "Political",
+        "Social",
+        "Technological"
+      ],
+      "n_categories": 6,
+      "alert_title": "アンタルヤCOP31への環境関心集中",
+      "description": "2026年開催予定のCOP31（アンタルヤ）に向けた気候交渉の準備が始まっています。前回COP会議の決裂経験を踏まえ、より実効的な合意形成への期待と課題が前もって報道されています。国際的な気候政策の再構築の重要な転換点になる可能性があります。",
+      "alert_title_en": "Antalya COP31 Climate Negotiations Ahead",
+      "description_en": "Preparations for 2026 COP31 in Antalya accelerate following recent negotiation failures. This indicates heightened international focus on reconstructing effective climate governance frameworks."
     },
     {
       "type": "SURGE",
@@ -230,26 +246,10 @@
         "Political",
         "Environmental"
       ],
-      "alert_title": "ブラジル大統領選の政治分極",
-      "description": "フラビオ・ボルソナーロ関連報道が2600倍に増加。ルーラ対ボルソナーロ家の政治対立が激化。ブラジルの政治分極が深刻化し、経済・環境政策の方向性が大きく揺らぐ。南米域内の政治的影響波及の可能性。",
-      "alert_title_en": "Brazil Presidential Race Intensifies Political Polarization",
-      "description_en": "Flavio Bolsonaro coverage surged 2,600 times, highlighting intensified Lula-Bolsonaro family political conflict. Brazilian political polarization deepens with significant implications for economic and environmental policy directions."
-    },
-    {
-      "type": "SURGE",
-      "level": "high",
-      "topic": "eisenkot",
-      "mentions": 191,
-      "ratio": 97282.7,
-      "historical_avg": 0.0,
-      "categories": [
-        "Social",
-        "Political"
-      ],
-      "alert_title": "イスラエル野党指導者ガディ・アイゼンコット",
-      "description": "元イスラエル国防軍参謀長ガディ・アイゼンコット関連報道が97000倍以上に爆発的増加。ガザでの息子を失った軍事指導者としての立場、ネタニヤフへの対抗馬としての台頭。イスラエル政治の転機を示唆。",
-      "alert_title_en": "Israeli Defense Chief Eisenkot Emerges as Netanyahu Challenger",
-      "description_en": "Coverage of retired military chief Gadi Eisenkot surged 97,000 times, reflecting his emergence as Netanyahu challenger. Loss of his son in Gaza lends moral weight to his political candidacy."
+      "alert_title": "※ノイズの可能性が高い",
+      "description": "※ノイズの可能性が高い。アラート16「amending」は欧州議会の法案手続きの報告書タイトルの重複であり、政策的な重要性を持たない定常的な事務処理の記録と見られます。",
+      "alert_title_en": "Routine EU Legislative Procedure Noise",
+      "description_en": "Alert 16 likely reflects routine European Parliament legislative procedure documentation without substantive policy significance."
     },
     {
       "type": "SURGE",
@@ -262,26 +262,26 @@
         "Political",
         "Environmental"
       ],
-      "alert_title": "ブラジル大選の決選投票へ",
-      "description": "ブラジル選挙報道が1700倍以上に急増。ルーラとボルソナーロの決選投票への進出が確定。反貧困政策か右派イデオロギーか、ブラジルの政治方向が南米全体に波及。地域統合と対立軸の再編。",
-      "alert_title_en": "Brazil Election Heads to Lula-Bolsonaro Runoff",
-      "description_en": "Brazil election coverage surged 1,754 times, confirming Lula-Bolsonaro runoff. Fundamental choice between anti-poverty policy and rightist ideology with implications for regional integration."
+      "alert_title": "※ノイズの可能性が高い",
+      "description": "※ノイズの可能性が高い。アラート17「article gdpr」は関連記事タイトルが空欄であり、実質的なニュース内容が不明です。GDPR関連の単なるキーワード抽出ノイズと判断されます。",
+      "alert_title_en": "GDPR Article Reference Noise",
+      "description_en": "Alert 17 shows no associated article content; appears to be keyword extraction noise without substantive news value."
     },
     {
       "type": "SURGE",
       "level": "high",
       "topic": "antalya",
-      "mentions": 146,
-      "ratio": 3233.2,
+      "mentions": 147,
+      "ratio": 3255.3,
       "historical_avg": 0.0,
       "categories": [
         "Political",
         "Environmental"
       ],
-      "alert_title": "COP31アンタルヤへの気候交渉転換",
-      "description": "2027年トルコ・アンタルヤでのCOP31開催予定に関連報道が3200倍に急増。気候交渉の次フェーズ準備が本格化。交渉形式や成果目標の再検討と主要排出国の姿勢変化を予測。",
-      "alert_title_en": "COP31 in Antalya Turkey Marks Climate Summit Phase Shift",
-      "description_en": "Coverage of planned COP31 in Antalya, Turkey surged 3,200 times, signaling launch of next climate negotiation phase. Indicates reassessment of negotiation format and target-setting with major emitter strategy shifts."
+      "alert_title": "EU メタン規制の新たな実装段階",
+      "description": "メタン規制が初めて本格的に報道される段階に入っています。欧州議会の実装質疑と、トルコのCOP開催地でのメタン漏出報告が同時期に出現しており、規制遵守と実効性の国際的な監視が強化される兆候です。エネルギー・農業セクターに対する規制圧力が今後強まるでしょう。",
+      "alert_title_en": "EU Methane Regulation Implementation Phase",
+      "description_en": "Methane regulation enters implementation phase with European Parliament oversight and reports of methane mega-leaks from COP host Turkey. This signals strengthening regulatory enforcement and international accountability for emissions sectors."
     },
     {
       "type": "SURGE",
@@ -297,25 +297,25 @@
         "Environmental"
       ],
       "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。欧州議会の法案修正プロセスに関する定常的な行政文書。\"amending\"は法制度プロセスの常用語。真の政策転換を示す兆候ではなく、通常の立法手続き。",
-      "alert_title_en": "Noise Alert - Routine Legislative Process",
-      "description_en": "※Likely noise. References to European Parliament regulation amendments represent routine legislative procedures. Generic administrative language without substantive policy signal."
+      "description": "※ノイズの可能性が高い。アラート19「amending methane」はアラート16と同一の欧州議会法案タイトルの機械的な重複です。メタン規制の実質的な内容ではなく、形式的な法案名の抽出ノイズです。",
+      "alert_title_en": "EU Methane Amendment Procedure Noise",
+      "description_en": "Alert 19 is mechanical duplication of Alert 16 EU legislative procedure titles, representing form rather than substantive methane regulation content."
     },
     {
       "type": "SURGE",
       "level": "high",
       "topic": "article gdpr",
-      "mentions": 132,
-      "ratio": 2101.0,
+      "mentions": 134,
+      "ratio": 2132.8,
       "historical_avg": 0.0,
       "categories": [
         "Economic",
         "Legal"
       ],
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。GDPRは既存規制であり、記事タイトルが空白。初出とされているが、GDPR関連の法律解釈が継続的に報道されるのは常態。新兆候性が低い。",
-      "alert_title_en": "Noise Alert - Existing Regulation Coverage",
-      "description_en": "※Likely noise. GDPR is established regulation with no supporting article titles. Continuous GDPR-related legal coverage is standard practice, lacking novelty."
+      "alert_title": "米国違法サイト遮断法の再登場",
+      "description": "米国議会がVPN等を対象にした新たなサイトブロッキング法案を提出し、知的財産保護と表現の自由の対立が顕在化しています。初出のトピックであり、デジタル規制が段階的に強化される新しい局面を示唆しています。今後、プライバシー保護と執法権限のバランスが政治的争点になります。",
+      "alert_title_en": "US Site-Blocking Bill with VPN Targeting",
+      "description_en": "New US congressional bill targets site-blocking including VPNs, escalating IP protection vs digital freedom tensions. This signals intensifying government control over digital infrastructure with privacy implications."
     },
     {
       "type": "EMERGENCE",
@@ -326,10 +326,10 @@
         "Legal",
         "Political"
       ],
-      "alert_title": "メタン排出規制の本格実装開始",
-      "description": "メタン規制に関する初出報道が119回に達する。欧州議会での実装質疑が活発化。メタン排出削減が気候政策の具体的実行段階へ移行。各産業のメタン管理コスト増加と規制対応が急務。",
-      "alert_title_en": "Methane Regulation Implementation Becomes Operational Priority",
-      "description_en": "Methane regulation coverage emerges with 119 appearances, with European Parliament intensifying implementation scrutiny. Marks shift from climate commitment to concrete methane management requirements affecting industry operations."
+      "alert_title": "※ノイズの可能性が高い",
+      "description": "※ノイズの可能性が高い。アラート21「cop bulletin」は関連記事タイトルが著作権訴訟やデータプライバシー記事であり、気候会議（COP）との関連性が不明です。キーワード「cop」が警察（cops）と混同された可能性が高いです。",
+      "alert_title_en": "COP Bulletin Mixed Keyword Noise",
+      "description_en": "Alert 21 appears to confuse 'COP' (climate conferences) with police references; related articles concern copyright litigation and data privacy with no climate connection."
     },
     {
       "type": "EMERGENCE",
@@ -340,10 +340,10 @@
         "Legal",
         "Political"
       ],
-      "alert_title": "メタン規制の法案修正が焦点",
-      "description": "メタン規制修正案が初出で114回出現。欧州委員会による既存規則の改正が進行中。産業界への規制負担が段階的に強化される。エネルギー・農業・廃棄物産業への影響が実現段階へ。",
-      "alert_title_en": "Methane Regulation Amendment Bills Drive New Compliance Framework",
-      "description_en": "Methane regulation amendment coverage emerges with 114 occurrences. European Commission revisions advance regulatory burden on industry. Staged compliance requirements will significantly impact energy, agriculture, and waste sectors."
+      "alert_title": "※ノイズの可能性が高い",
+      "description": "※ノイズの可能性が高い。アラート22「future religions」の関連記事は、ブレグジット、AI革新、精神衛生などバラバラなトピックであり、「religions（宗教）」というキーワードが実際には記事内容に出現せず、機械抽出の誤りと見られます。",
+      "alert_title_en": "Future Religions Extraction Error",
+      "description_en": "Alert 22 'future religions' shows no coherent theme; articles cover Brexit, AI, mental health with no actual religious content, indicating keyword extraction failure."
     },
     {
       "type": "EMERGENCE",
@@ -354,9 +354,9 @@
         "Legal"
       ],
       "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"site blocking\"の記事内容が無関係（建設廃棄物、ICE強制送還、VPN規制など）。キーワード抽出の誤りと考えられ、一貫した政策テーマが見当たらない。",
-      "alert_title_en": "Noise Alert - Keyword Extraction Mismatch",
-      "description_en": "※Likely noise. Article content (construction waste, immigration enforcement, VPN regulations) shows no coherent 'site blocking' theme. Appears to be keyword extraction error."
+      "description": "※ノイズの可能性が高い。アラート23「media surveillance」は社会メディア規制、反ユダヤ主義報道、民主主義ハーム議論、サイバー防御、TikTok等がランダムに混在しており、統一的なテーマを欠いています。複数の独立した議論の機械的な集約ノイズと判断されます。",
+      "alert_title_en": "Media Surveillance Mixed Topic Noise",
+      "description_en": "Alert 23 aggregates disconnected topics (social media regulation, antisemitism, cyber defense, TikTok) without coherent theme, representing mechanical keyword aggregation rather than substantive phenomenon."
     },
     {
       "type": "EMERGENCE",
@@ -368,23 +368,23 @@
         "Environmental"
       ],
       "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"COP bulletin\"として初出報道69回とされるが、記事内容が著作権訴訟、警察データ流出など気候政策と無関係。キーワード抽出ロジックの誤動作と考えられる。",
-      "alert_title_en": "Noise Alert - Thematic Misalignment in Climate Coverage",
-      "description_en": "※Likely noise. Despite 69 appearances of 'COP bulletin,' article content concerns copyright litigation and police data leaks, unrelated to climate policy. Indicates keyword extraction malfunction."
+      "description": "※ノイズの可能性が高い。アラート24「navi pillay」は関連記事タイトルが「geoeconomic risk」の繰り返しであり、「Navi Pillay」という国連人権高等弁務官の名前と実際の記事内容に関連性がありません。名前認識エラーと見られます。",
+      "alert_title_en": "Navi Pillay Name Recognition Error",
+      "description_en": "Alert 24 'navi pillay' shows only 'geoeconomic risk' articles with no connection to UN High Commissioner Navi Pillay, indicating person name extraction error."
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "future religions",
-      "mentions": 66,
+      "mentions": 67,
       "categories": [
         "Social",
         "Political"
       ],
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"future religions\"という表現が不自然。記事内容はブレグジット、AI展開、精神衛生上の問題など全く異なる。テキスト処理エラーと判定。",
-      "alert_title_en": "Noise Alert - Semantic Extraction Error",
-      "description_en": "※Likely noise. The phrase 'future religions' is anomalous, with article content covering Brexit, AI deployment, and mental health issues. Clear text processing error."
+      "alert_title": "アフリカの教育アクセス革新企業",
+      "description": "ウガンダ発のソーシャルエンタープライズ「Zetu Africa」が、子どもの教育機会平等を掲げて注目されています。初出のトピックであり、アフリカでの教育デジタル化と社会的企業の台頭を示唆しています。今後、途上国のダイアルアップ教育アクセスが新たな成長分野として認識される可能性があります。",
+      "alert_title_en": "Zetu Africa Education Access Innovation",
+      "description_en": "Uganda-based social enterprise Zetu Africa gains visibility for equitable educational access. This signals emerging digital education innovation in Africa with implications for inclusive development."
     },
     {
       "type": "EMERGENCE",
@@ -396,36 +396,36 @@
         "Legal"
       ],
       "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"media surveillance\"という分類が、メディアペイウォール論争やソーシャルメディアと民主主義など複数の異なるテーマを無理に統合。テーマの一貫性がない。",
-      "alert_title_en": "Noise Alert - Forced Thematic Aggregation",
-      "description_en": "※Likely noise. 'Media surveillance' classification forces unrelated topics (paywall disputes, social media democracy concerns) into artificial coherence. Lacks genuine thematic consistency."
-    },
-    {
-      "type": "EMERGENCE",
-      "level": "high",
-      "topic": "zetu africa",
-      "mentions": 62,
-      "categories": [
-        "Economic",
-        "Social"
-      ],
-      "alert_title": "アフリカの教育イノベーション加速",
-      "description": "ウガンダ発の社会企業Zetu Africaが初出で62回報道。太陽エネルギー活用による教育機会提供モデルが注目。アフリカの格差解消と持続可能な開発目標達成への実践的アプローチ。社会起業のアフリカでの定着と国際展開の可能性。",
-      "alert_title_en": "Uganda Social Enterprise Zetu Africa Advances African Education",
-      "description_en": "Uganda-based social enterprise Zetu Africa emerges with 62 reports, promoting solar energy-powered educational access. Demonstrates innovative African approach to inequality reduction and SDG achievement."
+      "description": "※ノイズの可能性が高い。アラート26「zotro osvobozen」は同一のチェコ語（？）タイトルが6回繰り返されるだけで、実質的なニュース報道ではなく、言語処理エラーまたはデータ重複の可能性が高いです。意味不明です。",
+      "alert_title_en": "Czech Language Repetition Noise",
+      "description_en": "Alert 26 'zotro osvobozen' consists only of identical title repetitions in unclear language, indicating data duplication or language processing error."
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "navi pillay",
-      "mentions": 62,
+      "mentions": 64,
       "categories": [
         "Legal"
       ],
       "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"navi pillay\"として記事タイトルが地政学的リスク分析論文の重複。人物や組織の明確な識別ができない。キーワード抽出の信頼性が低い。",
-      "alert_title_en": "Noise Alert - Unidentifiable Topic Entity",
-      "description_en": "※Likely noise. 'Navi pillay' articles focus on geoeconomic risk analysis with no coherent topical connection. Poor entity identification and low extraction reliability."
+      "description": "※ノイズの可能性が高い。アラート27「resist data」は「The sound of resistance」というタイトルが6回繰り返されるだけで、実質的な内容が不明です。メディア記事の欠落またはデータ収集エラーと見られます。",
+      "alert_title_en": "Resistance Sound Title Repetition Noise",
+      "description_en": "Alert 27 repeats single title 'The sound of resistance' six times with no substantive content, indicating data collection error or missing article information."
+    },
+    {
+      "type": "EMERGENCE",
+      "level": "high",
+      "topic": "zetu africa",
+      "mentions": 63,
+      "categories": [
+        "Economic",
+        "Social"
+      ],
+      "alert_title": "データセンター建設への地域抵抗",
+      "description": "データセンター建設に対する地域組織の抵抗活動が初めて報道される段階に入っています。AI時代の電力需要急増とそれに対する環境・地域コミュニティの警告が衝突する構図です。今後、テック企業のインフラ拡張とローカルコミュニティの対立が主要な社会的争点になる可能性があります。",
+      "alert_title_en": "Community Resistance to Data Center Expansion",
+      "description_en": "Community organizers share strategies to resist data center construction, indicating emerging conflict between AI infrastructure expansion and local environmental-social concerns. This signals growing grassroots opposition to tech expansion."
     },
     {
       "type": "EMERGENCE",
@@ -434,50 +434,34 @@
       "mentions": 56,
       "categories": [
         "Social"
-      ],
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。チェコ語の表現\"zotročení k osvobození\"（奴隷化から解放へ）が56回重複。同一記事の重複計上と考えられる。有意な新兆候ではなく、データ重複。",
-      "alert_title_en": "Noise Alert - Duplicate Czech Language Content",
-      "description_en": "※Likely noise. Czech phrase 'Od zotročení k osvobození' appears 56 times in duplicate entries. Represents data duplication rather than multiple independent news events."
-    },
-    {
-      "type": "EMERGENCE",
-      "level": "high",
-      "topic": "australia cop",
-      "mentions": 55,
-      "categories": [
-        "Environmental"
-      ],
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"australia cop\"という表現が不自然。記事内容がAIチャットボット規制、炭鉱開発、日本食プロモーションなど無関連。気候政策との接続点が明確でない。",
-      "alert_title_en": "Noise Alert - Thematically Incoherent Australia Coverage",
-      "description_en": "※Likely noise. 'Australia COP' phrase is anomalous, with articles covering AI chatbot regulation, coal mining, and food promotion. No clear climate policy connection."
+      ]
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "resist data",
-      "mentions": 55,
+      "mentions": 56,
       "categories": [
         "Technological"
-      ],
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"resist data\"という抽象的な表現が55回同一の記事から重複出現。\"The sound of resistance\"という詩的な表現のみ。実質的な兆候ではなくテキストノイズ。",
-      "alert_title_en": "Noise Alert - Abstract Repetitive Phrases",
-      "description_en": "※Likely noise. 'Resist data' appears 55 times as repeated entry of single poetic article 'The sound of resistance.' Lacks substantive policy signal or coherent thematic meaning."
+      ]
     },
     {
       "type": "EMERGENCE",
       "level": "high",
       "topic": "center organizers",
-      "mentions": 55,
+      "mentions": 56,
       "categories": [
         "Technological"
-      ],
-      "alert_title": "※ノイズの可能性が高い",
-      "description": "※ノイズの可能性が高い。\"center organizers\"が55回出現するが、記事内容がAIデータセンター、イスラム系住民、移民処理センターなど全く異なる。キーワード抽出ロジックの誤り。",
-      "alert_title_en": "Noise Alert - Unrelated Content Aggregation",
-      "description_en": "※Likely noise. 'Center organizers' appears 55 times across unrelated articles on AI data centers, Muslim migration, and immigration processing. Clear keyword extraction error."
+      ]
+    },
+    {
+      "type": "EMERGENCE",
+      "level": "high",
+      "topic": "organizers share",
+      "mentions": 56,
+      "categories": [
+        "Technological"
+      ]
     }
   ]
 }
